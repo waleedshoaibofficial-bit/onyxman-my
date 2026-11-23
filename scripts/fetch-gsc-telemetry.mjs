@@ -90,6 +90,14 @@ const INSPECT_URLS = [
   'https://www.onyxmen.my/ms/panduan/panduan-tenaga-lelaki-kerja-syif-malam-dan-stamina-malaysia/',
   'https://www.onyxmen.my/guides/malaysia-botanical-supplement-standardization-dataset-2026/',
   'https://www.onyxmen.my/ms/panduan/dataset-piawaian-suplemen-botani-lelaki-malaysia-2026/',
+  'https://www.onyxmen.my/guides/grow-xl-review-malaysia-real-buyer-results-guide/',
+  'https://www.onyxmen.my/ms/panduan/review-grow-xl-malaysia-pengalaman-pengguna-dan-kesan/',
+  'https://www.onyxmen.my/guides/original-mens-vitality-supplement-price-guide-malaysia-2026/',
+  'https://www.onyxmen.my/ms/panduan/senarai-harga-hammer-of-thor-horsemen-grow-xl-original-malaysia/',
+  'https://www.onyxmen.my/guides/herbal-vitality-capsule-diet-caffeine-rules-malaysia/',
+  'https://www.onyxmen.my/ms/panduan/pantang-larang-makan-kapsul-herba-lelaki-kopi-air-kelapa-malaysia/',
+  'https://www.onyxmen.my/guides/magnum-pump-xr-review-nitric-oxide-gym-malaysia/',
+  'https://www.onyxmen.my/ms/panduan/review-magnum-pump-xr-malaysia-suplemen-gym-nitrik-oksida/',
 ];
 
 function base64UrlEncode(input) {

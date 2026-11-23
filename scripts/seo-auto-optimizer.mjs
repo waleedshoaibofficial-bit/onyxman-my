@@ -66,23 +66,23 @@ function buildOptimalSerpMeta(route, rawTitle, rawDesc) {
     },
     '/horsemen-malaysia/': {
       title: 'Horsemen Malaysia [100% Original RM159] ✓ 20 Caps COD Discreet',
-      desc: '✓ 100% Original Horsemen Man Virility Enhancement (20 Capsules x 500mg) Tongkat Ali 100:1 & Maca. Buy 1 RM 159, 2 RM 286 (10% OFF), 3 RM 405 (15% OFF) COD.',
+      desc: '✓ Pure Botanical Horsemen 500mg (Zero Hidden Chemicals): Inspect sealed bottle before paying COD. Tongkat Ali 100:1 & Maca. 1 RM159 · 2 RM286 (-10%).',
     },
     '/ms/horsemen-malaysia/': {
       title: 'Horsemen Malaysia [Original RM159] ✓ 20 Kapsul COD Bungkusan Rahsia',
-      desc: '✓ Beli Horsemen kapsul lelaki Malaysia 100% Original (20 Kapsul x 500mg) Tongkat Ali & Maca. 1 Botol RM 159, 2 RM 286 (-10%), 3 RM 405 (-15%) Bayar Bila Sampai.',
+      desc: '✓ 100% Herba Tulen Horsemen 500mg Tanpa Kimia Terlarang. Semak seal botol dahulu baru bayar COD! 1 Botol RM159 · 2 Botol RM286 (-10% + Pos Percuma).',
     },
     '/hammer-of-thor-malaysia/': {
       title: "Hammer of Thor Malaysia [100% Original RM159] ✓ 20 Veg Caps COD",
-      desc: "✓ 100% Original Hammer of Thor Men's Health Malaysia (20 Veg. Capsules) 60% Saponin Tribulus & Maca. Buy 1 RM 159, 2 RM 286 (10% OFF), 3 RM 405 (15% OFF) COD.",
+      desc: "✓ Pure Botanical Hammer of Thor (Zero Hidden Drugs): Inspect sealed 20 Veg Caps bottle before paying COD! 60% Saponin Tribulus. 1 RM159 · 2 RM286 (-10%).",
     },
     '/ms/hammer-of-thor-malaysia/': {
       title: 'Hammer of Thor Original Malaysia [RM159 COD] ✓ 20 Kapsul Veg',
-      desc: '✓ Beli Hammer of Thor kapsul original Malaysia (20 Kapsul Veg.) Tribulus 60% Saponin. 1 Botol RM 159, 2 RM 286 (-10%), 3 RM 405 (-15%) COD Bayar Bila Sampai.',
+      desc: '✓ Herba Tulen Hammer of Thor (20 Kapsul Veg) Tanpa Bahan Kimia Terlarang. Semak seal botol dahulu baru bayar COD! 1 RM159 · 2 RM286 (-10% Pos Percuma).',
     },
     '/grow-xl-malaysia/': {
       title: 'Grow XL Malaysia / GrowXL [100% Original RM159] ✓ 30 Caps COD',
-      desc: '✓ 100% Original Grow XL Malaysia / GrowXL for Men (30 Capsules) Extra-Strength Tongkat Ali & Maca. Buy 1 RM 159, 2 RM 286 (-10%), 3 RM 405 (-15%) discreet COD.',
+      desc: '✓ Pure Botanical Grow XL / GrowXL (30 Caps, Zero Synthetic Drugs): Inspect sealed bottle first on COD! Tongkat Ali & Maca. 1 RM159 · 2 RM286 (-10%).',
     },
     '/ms/grow-xl-malaysia/': {
       title: 'Grow XL Original Malaysia [RM159 COD] ✓ 30 Kapsul Ekstra Kuat',
@@ -98,11 +98,11 @@ function buildOptimalSerpMeta(route, rawTitle, rawDesc) {
     },
     '/products/horsemen/': {
       title: 'Horsemen Man Virility [100% Original RM159] ✓ Buy 2 Save 10% COD',
-      desc: '✓ Official Horsemen Man Virility (20 Capsules x 500mg) Tongkat Ali 100:1 & Black Maca. Buy 1 RM 159, Buy 2 RM 286 (10% OFF), Buy 3 RM 405 (15% OFF) Malaysia COD.',
+      desc: '✓ Official Horsemen 500mg (20 Caps, 100% Botanical — Zero Hidden Drugs): Check sealed bottle before paying COD! 1 RM159 · 2 RM286 (-10%) · 3 RM405 (-15%).',
     },
     '/products/hammer-of-thor/': {
       title: "Hammer of Thor Men's Health [Original RM159] ✓ Buy 2 Save 10% COD",
-      desc: "✓ Official Hammer of Thor Men's Health (20 Veg. Capsules) 60% Tribulus saponins & Maca. Buy 1 RM 159, Buy 2 RM 286 (10% OFF), Buy 3 RM 405 (15% OFF) Malaysia COD.",
+      desc: "✓ Official Hammer of Thor (20 Veg Caps, 100% Botanical — Zero Synthetic Drugs): Inspect seal first on COD! 1 RM159 · 2 RM286 (-10%) · 3 RM405 (-15%).",
     },
     '/products/grow-xl/': {
       title: 'GrowXL for Men / Grow XL [100% Original RM159] ✓ 30 Caps COD MY',
@@ -122,7 +122,7 @@ function buildOptimalSerpMeta(route, rawTitle, rawDesc) {
     },
     '/ms/produk/grow-xl/': {
       title: 'Grow XL / GrowXL Original Malaysia [RM159 COD] ✓ Bungkusan Rahsia',
-      desc: '✓ Stok Rasmi Grow XL / GrowXL Original (30 Kapsul) Tongkat Ali Ekstra Kuat & Maca. Beli 1 RM 159, 2 RM 286 (-10%), 3 RM 405 (-15%) COD Bayar Bila Sampai Malaysia.',
+      desc: '✓ Stok Rasmi Grow XL Original (30 Kapsul Herba Tulen, Tanpa Kimia Terlarang): Semak botol dahulu baru bayar COD! 1 RM159 · 2 RM286 (-10%) · 3 RM405.',
     },
     '/ms/produk/magnum-pump-xr/': {
       title: 'Magnum Pump XR Original Malaysia [RM159 COD] ✓ Bayar Bila Sampai',
@@ -130,11 +130,11 @@ function buildOptimalSerpMeta(route, rawTitle, rawDesc) {
     },
     '/guides/hammer-of-thor-original-vs-fake-malaysia/': {
       title: 'Hammer of Thor Original vs Fake Malaysia [20 Veg Caps RM159]',
-      desc: "✓ Spot 100% Original Hammer of Thor Men's Health Malaysia (20 Veg. Capsules, 60% Saponin Tribulus) vs RM 30 fake capsules. Buy 1 RM 159, 2 RM 286 (-10%) COD.",
+      desc: "✓ Avoid chemical-spiked fakes: verify Original Hammer of Thor (20 Veg Caps, 60% Tribulus) & inspect sealed bottle before paying COD. 1 RM159 · 2 RM286.",
     },
     '/ms/panduan/hammer-of-thor-original-vs-tiruan-malaysia/': {
       title: 'Hammer of Thor Original vs Tiruan Malaysia [20 Kapsul RM159]',
-      desc: '✓ Cara kenal Hammer of Thor Original Malaysia (20 Kapsul Veg. Tribulus 60% Saponin) vs kapsul tiruan murah. Beli 1 RM 159, 2 RM 286 (-10%) COD Rahsia.',
+      desc: '✓ Elak pil tiruan berkimia: cara sahkan Hammer of Thor Original (20 Kapsul Veg) & semak botol dahulu sebelum bayar COD! 1 RM159 · 2 RM286 (-10% Pos Percuma).',
     },
     '/guides/growxl-for-men-30-capsule-dosage-guide-malaysia/': {
       title: 'GrowXL for Men / Grow XL Malaysia [30 Caps Dosage & COD RM159]',
@@ -248,6 +248,39 @@ function buildOptimalSerpMeta(route, rawTitle, rawDesc) {
       title: 'Dataset Piawaian Suplemen Botani Lelaki Malaysia (2026 Rasmi)',
       desc: '✓ Dataset terbuka 2026 suplemen botani lelaki Malaysia (CSV & JSON): nisbah ekstrak Tongkat Ali 100:1, Maca, Tribulus 60% Saponin & semakan ketulenan botol.',
     },
+    '/guides/grow-xl-review-malaysia-real-buyer-results-guide/': {
+      title: 'Grow XL Review Malaysia 2026 [30 Caps Ingredients & Results]',
+      desc: '✓ Honest Grow XL / GrowXL for Men Review Malaysia 2026: 30-capsule Tongkat Ali & Maca timeline, real cycle checklist & original COD pricing (RM159 / RM286).',
+    },
+    '/ms/panduan/review-grow-xl-malaysia-pengalaman-pengguna-dan-kesan/': {
+      title: 'Review Grow XL Malaysia 2026 [Kesan Sebenar & 30 Kapsul]',
+      desc: '✓ Review jujur Grow XL / GrowXL Malaysia 2026: bahan Tongkat Ali & Maca, garis masa kesan 7–30 hari, cara elak tiruan & harga rasmi COD RM159 / RM286.',
+    },
+    '/guides/original-mens-vitality-supplement-price-guide-malaysia-2026/': {
+      title: 'Original Mens Supplement Price Guide Malaysia 2026 [RM159 COD]',
+      desc: '✓ Official 2026 Malaysia price list for Original Horsemen, Hammer of Thor, Grow XL & Magnum Pump XR: 1 RM159, 2 RM286 (-10% Free COD), 3 RM405 (-15%).',
+    },
+    '/ms/panduan/senarai-harga-hammer-of-thor-horsemen-grow-xl-original-malaysia/': {
+      title: 'Senarai Harga Hammer of Thor, Horsemen & Grow XL Malaysia 2026',
+      desc: '✓ Senarai harga rasmi 2026 Hammer of Thor, Horsemen, Grow XL & Magnum Pump XR Original Malaysia: 1 RM159, 2 RM286 (-10% Pos Percuma), 3 RM405 (-15%) COD.',
+    },
+    '/guides/herbal-vitality-capsule-diet-caffeine-rules-malaysia/': {
+      title: 'Herbal Capsule Diet & Caffeine Rules Malaysia [Timing Guide]',
+      desc: '✓ What to avoid when taking Tongkat Ali, Maca & Tribulus capsules in Malaysia: kopi, teh tarik, coconut water spacing & meal-timing rules for max stamina.',
+    },
+    '/ms/panduan/pantang-larang-makan-kapsul-herba-lelaki-kopi-air-kelapa-malaysia/': {
+      title: 'Pantang Larang Makan Kapsul Herba Lelaki Malaysia [Kopi & Masa]',
+      desc: '✓ Panduan pantang larang makan kapsul Tongkat Ali, Horsemen & Hammer of Thor di Malaysia: jarak kopi O, air kelapa, air tebu & waktu makan paling berkesan.',
+    },
+    '/guides/magnum-pump-xr-review-nitric-oxide-gym-malaysia/': {
+      title: 'Magnum Pump XR Review Malaysia 2026 [Nitric Oxide Gym Guide]',
+      desc: '✓ Honest Magnum Pump XR Review Malaysia 2026 (30 Black Caps): L-Arginine + L-Citrulline nitric oxide blood-flow timing for gym & stamina. RM159 / RM286 COD.',
+    },
+    '/ms/panduan/review-magnum-pump-xr-malaysia-suplemen-gym-nitrik-oksida/': {
+      title: 'Review Magnum Pump XR Malaysia 2026 [Nitrik Oksida & Stamina]',
+      desc: '✓ Review lengkap Magnum Pump XR Malaysia 2026 (30 Kapsul Hitam): formula L-Arginine & L-Citrulline Nitrik Oksida untuk gim & tenaga harian. RM159 COD Rahsia.',
+    },
+
 
     "/compare/": {
       title: "Compare Horsemen, Hammer of Thor, Grow XL & Magnum Pump XR MY",

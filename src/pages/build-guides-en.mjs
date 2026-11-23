@@ -3911,6 +3911,358 @@ GUIDE_DOSSIERS.push(
   }
 );
 
+
+GUIDE_DOSSIERS.push(
+  {
+    guideNumber: 22,
+    microStep: 'ONYX-STD',
+    guideCode: 'GUIDE-22 · GROW XL REVIEW MALAYSIA',
+    slug: 'grow-xl-review-malaysia-real-buyer-results-guide',
+    canonicalEnPath: '/guides/grow-xl-review-malaysia-real-buyer-results-guide/',
+    alternateMsPath: '/ms/panduan/review-grow-xl-malaysia-pengalaman-pengguna-dan-kesan/',
+    enOutputPaths: ['guides/grow-xl-review-malaysia-real-buyer-results-guide/index.html'],
+    watermark: 'GROW XL REVIEW 22',
+    primaryProductSlug: 'grow-xl',
+    heroImage: '/assets/products/grow-xl-stage.webp',
+    portraitImage: '/assets/products/grow-xl-portrait.webp',
+    publishedDate: '2026-11-24T08:00:00+08:00',
+    updatedDate: '2026-11-24T08:00:00+08:00',
+    readingTime: '12 Min Independent Formulation Review',
+    seoTitle: 'Grow XL Review Malaysia 2026 [30 Caps Ingredients & Results]',
+    metaDescription: '✓ Honest Grow XL / GrowXL for Men Review Malaysia 2026: 30-capsule Tongkat Ali & Maca timeline, real cycle checklist & original COD pricing (RM159 / RM286).',
+    kicker: 'ONYX-STD · PROTOCOL GUIDE 22 · INDEPENDENT 30-DAY FORMULATION & BUYER REVIEW FOR MALAYSIA',
+    headline: 'Grow XL / GrowXL Review Malaysia 2026: <span class="foil-champagne-text">Honest 30-Day Ingredients &amp; Buyer Guide.</span>',
+    taxonomyStrip: [
+      '01 · BOTANICAL SCORE: 550MG X 30 DAILY CAPSULES',
+      '02 · CORE ACTIVES: TONGKAT ALI + MACA + HORNY GOAT WEED',
+      '03 · EXPECTATION BENCHMARK: CUMULATIVE DAY 7 TO DAY 30',
+      '04 · AUTHENTICITY CHECK: SEALED BOTTLE COD INSPECTION',
+    ],
+    executiveSummary: 'An unvarnished technical evaluation of Grow XL / GrowXL for Men (30 Capsules, SKU ONYX-GX-30) in Malaysia—breaking down realistic Day 1 to Day 30 conditioning milestones, botanical purity versus questionable online copies, and transparent RM 159 vs RM 286 cycle value.',
+    telemetry: [
+      { key: '01 · BOTTLE SPEC', val: '30 Capsules x 550mg', sub: 'Full calendar-month daily conditioning bottle' },
+      { key: '02 · KEY BOTANICALS', val: 'Tongkat Ali + Maca', sub: 'Zero synthetic drug spikes or harsh jitters' },
+      { key: '03 · REALISTIC ONSET', val: 'Week 1 to Week 4', sub: 'Steady stamina, recovery & morning drive lift' },
+      { key: '04 · VERIFIED PRICE', val: 'RM 159 / RM 286 / RM 405', sub: 'Inspect sealed parcel before paying courier COD' },
+    ],
+    pinnedSummaryBullets: [
+      'Grow XL (SKU ONYX-GX-30) is engineered as a steady 30-day botanical conditioning routine rather than an overnight chemical stimulant',
+      'Always cross-verify bottle count (30 full capsules) and induction seal via our Grow XL Original vs Fake Malaysia checklist before accepting any marketplace deal',
+      'Malaysian buyers report the clearest daytime stamina and workout recovery shifts between Day 10 and Day 28 of consistent post-breakfast intake',
+      'Choosing the 2-Bottle 60-day reserve at RM 286 lowers daily cost to RM 4.77 per capsule with complimentary plain-box COD nationwide',
+    ],
+    chapters: [
+      {
+        kicker: 'CHAPTER 01 · WHAT MALAYSIAN BUYERS ACTUALLY EXPERIENCE IN WEEKS 1 TO 4',
+        title: 'Separating Botanical Conditioning Reality From Exaggerated Online Claims.',
+        paragraphs: [
+          'Men searching for a Grow XL review in Malaysia often encounter two confusing extremes: old promotional blog posts promising impossible overnight anatomy changes, or alarmed forum comments triggered by counterfeit blister strips. Evaluating authentic Grow XL (30 Capsules x 550mg, SKU ONYX-GX-30) honestly requires looking at how standardized herbal extracts behave inside human physiology.',
+          'During Days 1 through 7, standardized Malaysian Eurycoma longifolia (Tongkat Ali) and Peruvian Maca root begin supporting baseline energy metabolism and afternoon alertness without racing heartbeats or facial flushing. Between Days 14 and 30, consistent daily supplementation typically translates into steadier physical endurance, improved exercise recovery, and more dependable evening vitality.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 02 · INGREDIENT ARCHITECTURE INSIDE EACH 550MG CAPSULE',
+        title: 'Why Capsule Weight, Extract Purity, and Zero Adulterants Matter.',
+        paragraphs: [
+          'A legitimate 30-capsule bottle of Grow XL balances adaptogenic roots (Tongkat Ali and gelatinized Maca) with circulation-supporting botanicals and essential trace minerals. Because genuine plant extracts work through cumulative endocrine and vascular pathways, you should never feel sudden throbbing migraines or blurred vision after swallowing a dose.',
+          'Before ordering from any unknown seller, inspect the exact visual security markers documented in our companion guide at /guides/grow-xl-original-vs-fake-malaysia/—authentic stock arrives exclusively in factory-sealed 30-capsule bottles, never loose 6-pill or 10-pill trial sachets.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 03 · WHO GETS THE STRONGEST VALUE FROM GROW XL VS. OTHER RESERVES',
+        title: 'Matching Your Daily Routine Across Kuala Lumpur, Penang, Johor, Sabah & Sarawak.',
+        paragraphs: [
+          'Grow XL is tailored specifically for Malaysian professionals, fathers, and active men aged 25 to 55 who prefer one simple post-breakfast capsule every morning for a full 30-day calendar month. Compared to 20-capsule evening formulas such as Horsemen or Hammer of Thor, Grow XL delivers 50% more capsules per bottle at the exact same RM 159.00 unit price (RM 5.30 per day).',
+          'Men focused primarily on heavy weight-training pumps often pair or alternate with Magnum Pump XR, whereas buyers seeking sustained all-day vitality without complicated timing schedules consistently rank Grow XL as their most practical first bottle.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 04 · TRANSPARENT 2026 COST BREAKDOWN & INSPECT-FIRST COD',
+        title: 'Why Checking Your Sealed Bottle at the Door Protects Malaysian Customers.',
+        paragraphs: [
+          'Through onyxmen.my, pricing remains completely standardized nationwide: 1 Bottle (30-Day Cycle) is RM 159.00, 2 Bottles (60-Day Cycle) is RM 286.00 (saving RM 32 with Free Discreet COD), and 3 Bottles (90-Day Vault) is RM 405.00 (saving RM 72).',
+          'Every parcel leaves Kuala Lumpur in plain unmarked packaging under OM Fulfilment Logistics, allowing customers across Semenanjung, Sabah, and Sarawak to inspect the intact outer seal before handing cash to the courier or confirming via WhatsApp +60 14-298 5919.',
+        ],
+      },
+    ],
+    protocolSteps: [
+      { code: 'GXR-01 · VERIFY', title: 'Inspect Sealed 30-Capsule Bottle & Lot Code First', metric: '30 Caps Exact', desc: 'Cross-check seal markers against /guides/grow-xl-original-vs-fake-malaysia/ upon COD arrival.' },
+      { code: 'GXR-02 · MORNING', title: 'Take 1 Capsule 30 Minutes After Breakfast', metric: '550mg Daily Dose', desc: 'Pairs cleanly with eggs, oats, or Malaysian breakfast foods for gentle gastric comfort.' },
+      { code: 'GXR-03 · LOG', title: 'Track Afternoon Stamina & Sleep Quality Weekly', metric: 'Day 7 / 14 / 30', desc: 'Botanical adaptogens compound steadily over 4 weeks rather than spiking artificially.' },
+      { code: 'GXR-04 · HYDRATE', title: 'Drink 2.5L–3.0L Plain Water Daily in Tropical Heat', metric: 'Optimal Circulation', desc: 'Supports vascular nutrient delivery across humid Malaysian workdays.' },
+      { code: 'GXR-05 · VALUE', title: 'Upgrade to 60-Day 2-Bottle Pack (RM 286 Free COD)', metric: 'RM 4.77 / Day', desc: 'Prevents momentum drop-off after Day 30 while saving RM 32 instantly.' },
+    ],
+    faqs: [
+      { questionEn: 'Does Grow XL really work overnight in Malaysia?', answerEn: 'No legitimate pure botanical supplement works like a synthetic chemical pill overnight. Authentic Grow XL builds natural energy, stamina, and recovery progressively across Days 7 to 30 of consistent daily use.' },
+      { questionEn: 'How many capsules are inside an original Grow XL bottle?', answerEn: 'An authentic Grow XL / GrowXL for Men bottle contains exactly 30 sealed 550mg capsules for a full 30-day daily cycle.' },
+      { questionEn: 'How can I make sure I do not receive a fake Grow XL bottle?', answerEn: 'Order directly via onyxmen.my with inspect-first COD and verify the intact induction foil seal, 30-capsule count, and crisp batch print before paying.' },
+      { questionEn: 'What is the daily cost of the 2-bottle Grow XL package in Malaysia?', answerEn: 'At RM 286 for 2 bottles (60 capsules total), your daily cost drops to RM 4.77 per capsule including free discreet nationwide COD.' },
+    ],
+  },
+  {
+    guideNumber: 23,
+    microStep: 'ONYX-STD',
+    guideCode: 'GUIDE-23 · OFFICIAL 2026 MALAYSIA PRICE GUIDE',
+    slug: 'original-mens-vitality-supplement-price-guide-malaysia-2026',
+    canonicalEnPath: '/guides/original-mens-vitality-supplement-price-guide-malaysia-2026/',
+    alternateMsPath: '/ms/panduan/senarai-harga-hammer-of-thor-horsemen-grow-xl-original-malaysia/',
+    enOutputPaths: ['guides/original-mens-vitality-supplement-price-guide-malaysia-2026/index.html'],
+    watermark: 'PRICE GUIDE 2026',
+    primaryProductSlug: 'horsemen',
+    heroImage: '/assets/products/lineup-hero-stage.webp',
+    portraitImage: '/assets/products/horsemen-portrait.webp',
+    publishedDate: '2026-11-24T08:00:00+08:00',
+    updatedDate: '2026-11-24T08:00:00+08:00',
+    readingTime: '10 Min 2026 Pricing & Bundle Audit',
+    seoTitle: 'Original Mens Supplement Price Guide Malaysia 2026 [RM159 COD]',
+    metaDescription: '✓ Official 2026 Malaysia price list for Original Horsemen, Hammer of Thor, Grow XL & Magnum Pump XR: 1 RM159, 2 RM286 (-10% Free COD), 3 RM405 (-15%).',
+    kicker: 'ONYX-STD · PROTOCOL GUIDE 23 · TRANSPARENT 2026 MALAYSIA RETAIL PRICE BENCHMARK & COD AUDIT',
+    headline: 'Official 2026 Price Guide Malaysia: <span class="foil-champagne-text">RM 159 vs. RM 286 vs. RM 405 Breakdown.</span>',
+    taxonomyStrip: [
+      '01 · SINGLE BOTTLE: RM 159.00 FLAT RATE ALL 4 SKUS',
+      '02 · DUAL CYCLE (-10%): RM 286.00 + FREE COD',
+      '03 · TRIPLE VAULT (-15%): RM 405.00 (SAVE RM 72)',
+      '04 · COUNTERFEIT FLOOR: WHY SUB-RM 70 LISTINGS FAIL',
+    ],
+    executiveSummary: 'The definitive 2026 Malaysian pricing ledger comparing per-capsule costs across Original Horsemen, Hammer of Thor, Grow XL, and Magnum Pump XR—plus why suspicious RM 30–RM 65 marketplace bargains signal diluted or adulterated stock.',
+    telemetry: [
+      { key: '01 · 1 BOTTLE TIER', val: 'RM 159.00 MYR', sub: 'Standard single-cycle entry across all 4 formulas' },
+      { key: '02 · 2 BOTTLE TIER', val: 'RM 286.00 (-10%)', sub: 'Save RM 32 vs RM 318 + Free Nationwide COD' },
+      { key: '03 · 3 BOTTLE TIER', val: 'RM 405.00 (-15%)', sub: 'Save RM 72 vs RM 477 + Priority VIP Dispatch' },
+      { key: '04 · PAYMENT SAFETY', val: 'Inspect-First COD', sub: 'Zero upfront card risk across all 16 MY states' },
+    ],
+    pinnedSummaryBullets: [
+      'Every flagship Onyxmen Malaysia bottle carries a fixed RM 159.00 retail price with automatic 10% (RM 286) and 15% (RM 405) bundle tiers',
+      'Per-day cost ranges from RM 4.50/day (3-bottle Grow XL or Magnum Pump XR) to RM 7.95/day (single-bottle 20-capsule reserves)',
+      'Genuine standardized 100:1 Tongkat Ali, 60% Saponin Tribulus, and plant HPMC encapsulation cannot be manufactured and air-freighted profitably at RM 35 retail',
+      'All Malaysian orders ship in unbranded boxes with Cash-On-Delivery inspection available from Kuala Lumpur to Kota Kinabalu and Kuching',
+    ],
+    chapters: [
+      {
+        kicker: 'CHAPTER 01 · COMPLETE 2026 PER-BOTTLE AND PER-DAY COST LEDGER',
+        title: 'Comparing Exact Ringgit Value Across All Four Formulations.',
+        paragraphs: [
+          'Malaysian shoppers frequently compare prices across dozens of listings for Horsemen, Hammer of Thor, Grow XL, and Magnum Pump XR and wonder why quotes swing wildly from RM 35 to RM 220. At Onyxmen Malaysia, all four standardized formulations share one transparent retail structure: RM 159.00 for 1 bottle, RM 286.00 for 2 bottles (10% discount off RM 318.00 plus free nationwide COD), and RM 405.00 for 3 bottles (15% discount off RM 477.00).',
+          'Broken down daily, a 30-capsule bottle (Grow XL or Magnum Pump XR) costs RM 5.30/day on 1 bottle, RM 4.77/day on 2 bottles, and RM 4.50/day on 3 bottles—less than a single specialty coffee in Kuala Lumpur. A 20-capsule concentrated formula (Horsemen or Hammer of Thor) costs RM 7.95/day on 1 bottle, RM 7.15/day on 2 bottles, and RM 6.75/day on 3 bottles.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 02 · WHY ULTRA-CHEAP RM 30–RM 65 LISTINGS CARRY HIDDEN RISKS',
+        title: 'Raw Extract Economics Behind Counterfeit Male Supplements in Malaysia.',
+        paragraphs: [
+          'Producing authentic 100:1 water-extracted Malaysian Tongkat Ali (Eurycoma longifolia), 60%-saponin Bulgarian Tribulus terrestris, and pharmaceutical-grade L-Citrulline Malate inside moisture-resistant HPMC capsules with induction seals carries fixed raw-material and cold-chain import costs.',
+          'When anonymous cross-border sellers list bottles at RM 29 or RM 49, laboratory analyses across Southeast Asia routinely uncover either inert rice-flour fillers with zero active herbs or illicitly spiked synthetic chemical dust designed to mimic an artificial rush at the expense of cardiovascular safety.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 03 · MIX-AND-MATCH BUNDLE SAVINGS (2-BOTTLE & 3-BOTTLE TIERS)',
+        title: 'Maximizing Your Ringgit Budget Across Semenanjung, Sabah & Sarawak.',
+        paragraphs: [
+          'First-time buyers testing a 20-day or 30-day cycle typically start with 1 bottle at RM 159.00. However, because botanical endurance peaks between Week 3 and Week 8, repeating a single-bottle purchase twice costs RM 318.00 plus separate courier handling—RM 32.00 more than locking in the 2-bottle RM 286.00 tier upfront.',
+          'Returning clients across Selangor, Johor, Penang, Kelantan, Sabah, and Sarawak frequently select the 3-bottle RM 405.00 vault to lock in RM 72.00 savings and guarantee unbroken 60-to-90 day supply.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 04 · ZERO-PREPAYMENT CASH ON DELIVERY & PRIVACY GUARANTEE',
+        title: 'How Direct-to-Door Courier Inspection Protects Your Money.',
+        paragraphs: [
+          'Never wire bank transfers to unverified social-media accounts offering suspiciously discounted stock. Every order placed through onyxmen.my or WhatsApp Concierge +60 14-298 5919 supports Cash On Delivery (COD) nationwide across Malaysia.',
+          'Your order is packed inside an unmarked plain carton labelled solely with OM Fulfilment Logistics so neighbors, office receptionists, and courier staff never see supplement branding.',
+        ],
+      },
+    ],
+    protocolSteps: [
+      { code: 'PRC-01 · AUDIT', title: 'Benchmark Against Official RM 159 / RM 286 / RM 405 Tiers', metric: 'Fixed 2026 Tariff', desc: 'Treat sub-RM 70 marketplace bottles as high-risk counterfeit flags immediately.' },
+      { code: 'PRC-02 · DAILY', title: 'Calculate Per-Capsule Cost Before Picking Pack Size', metric: 'RM 4.50 – RM 7.95', desc: '2-Bottle (-10%) and 3-Bottle (-15%) packs cut daily spend significantly.' },
+      { code: 'PRC-03 · MATCH', title: 'Select 20-Cap Concentrated vs. 30-Cap Daily Reserve', metric: '4 Flagship SKUs', desc: 'Uniform RM 159 base pricing lets you choose strictly by physiological goal.' },
+      { code: 'PRC-04 · COD', title: 'Choose Inspect-First Cash On Delivery Nationwide', metric: '0% Upfront Risk', desc: 'Pay your courier only when the discreet OM Fulfilment box reaches your hand.' },
+      { code: 'PRC-05 · VIP', title: 'Confirm Stock & Same-Day Cutoff on +60 14-298 5919', metric: '2:00 PM MYT Cutoff', desc: 'Fast 1–2 day Semenanjung and 2–4 day Sabah/Sarawak discreet dispatch.' },
+    ],
+    faqs: [
+      { questionEn: 'What is the official price of Hammer of Thor, Horsemen, Grow XL & Magnum Pump XR in Malaysia?', answerEn: 'All four authentic formulations share the exact official 2026 price list: RM 159 for 1 bottle, RM 286 for 2 bottles (10% OFF + Free COD), and RM 405 for 3 bottles (15% OFF).' },
+      { questionEn: 'Is Cash On Delivery (COD) free for the RM 286 two-bottle bundle across Malaysia?', answerEn: 'Yes. The 2-bottle RM 286 bundle includes complimentary nationwide discreet COD delivery across Peninsular Malaysia, Sabah, and Sarawak.' },
+      { questionEn: 'Why are some online listings selling similar bottles for RM 35 to RM 55?', answerEn: 'Authentic standardized extracts like 100:1 Tongkat Ali and 60% Saponin Tribulus cannot be produced genuinely at RM 35 retail. Ultra-cheap listings are commonly inert starch copies or risky adulterated counterfeits.' },
+      { questionEn: 'Are there extra hidden charges for Sabah and Sarawak COD delivery?', answerEn: 'Pricing is completely transparent before dispatch via onyxmen.my or WhatsApp +60 14-298 5919, with complimentary courier handling included on 2-bottle (RM 286) and 3-bottle (RM 405) bundles.' },
+    ],
+  }
+);
+
+
+GUIDE_DOSSIERS.push(
+  {
+    guideNumber: 24,
+    microStep: 'ONYX-STD',
+    guideCode: 'GUIDE-24 · HERBAL CAPSULE DIET & CAFFEINE RULES',
+    slug: 'herbal-vitality-capsule-diet-caffeine-rules-malaysia',
+    canonicalEnPath: '/guides/herbal-vitality-capsule-diet-caffeine-rules-malaysia/',
+    alternateMsPath: '/ms/panduan/pantang-larang-makan-kapsul-herba-lelaki-kopi-air-kelapa-malaysia/',
+    enOutputPaths: ['guides/herbal-vitality-capsule-diet-caffeine-rules-malaysia/index.html'],
+    watermark: 'DIET RULES 24',
+    primaryProductSlug: 'hammer-of-thor',
+    heroImage: '/assets/products/hammer-of-thor-stage.webp',
+    portraitImage: '/assets/products/hammer-of-thor-portrait.webp',
+    publishedDate: '2026-11-24T08:00:00+08:00',
+    updatedDate: '2026-11-24T08:00:00+08:00',
+    readingTime: '11 Min Absorption & Dietary Spacing Guide',
+    seoTitle: 'Herbal Capsule Diet & Caffeine Rules Malaysia [Timing Guide]',
+    metaDescription: '✓ What to avoid when taking Tongkat Ali, Maca & Tribulus capsules in Malaysia: kopi, teh tarik, coconut water spacing & meal-timing rules for max stamina.',
+    kicker: 'ONYX-STD · PROTOCOL GUIDE 24 · EVIDENCE-BASED DIETARY, CAFFEINE & ABSORPTION SPACING FOR MALAYSIA',
+    headline: 'Herbal Capsule Diet &amp; Caffeine Rules: <span class="foil-champagne-text">Kopi, Coconut Water &amp; Meal Spacing.</span>',
+    taxonomyStrip: [
+      '01 · CAFFEINE BUFFER: 60-MINUTE GAP FROM KOPI & TEH TARIK',
+      '02 · COCONUT WATER MYTH VS FACT: ELECTROLYTE TIMING',
+      '03 · LIPID PAIRING: WHY NASI CAMPUR HELPS SAPONINS',
+      '04 · CARBONATED SUGAR: AVOIDING BLOOD-GLUCOSE CRASHES',
+    ],
+    executiveSummary: 'A practical Malaysian nutritional protocol clarifying traditional herbal taboos (pantang larang)—explaining the real biochemistry behind kopi O tannins, fresh coconut water, sugarcane juice, iced drinks, and meal timing when taking Tongkat Ali, Maca, Tribulus, or L-Arginine.',
+    telemetry: [
+      { key: '01 · KOPI / TEH GAP', val: '60 Minutes Min.', sub: 'Prevents tannin chelation of Zinc & polyphenols' },
+      { key: '02 · WATER TEMP', val: 'Warm / Room Temp', sub: '300ml plain water dissolves HPMC shells swiftly' },
+      { key: '03 · COCONUT WATER', val: '2-Hour Spacing', sub: 'Great daytime electrolyte—just avoid co-swallowing' },
+      { key: '04 · MEAL SYNERGY', val: 'Balanced Protein/Fat', sub: 'Boosts fat-soluble ginseng & Tribulus uptake' },
+    ],
+    pinnedSummaryBullets: [
+      'You do not need to quit Malaysian kopi O or teh tarik forever—simply keep a 60-minute buffer before or after swallowing herbal capsules',
+      'Drinking 300ml of room-temperature or warm plain water accelerates HPMC vegetarian shell dissolution compared to ice-cold sugary beverages',
+      'Fresh coconut water (air kelapa) and sugarcane juice (air tebu) do not permanently erase herbal cycles, but spacing them 2 hours apart avoids rapid diuretic flushing',
+      'Pairing adaptogenic capsules with natural dietary fats (eggs, grilled fish, avocado, or moderate santan) significantly improves saponin bioavailability',
+    ],
+    chapters: [
+      {
+        kicker: 'CHAPTER 01 · KOPI O KAW, TEH TARIK & TANNIN BINDING BIOCHEMISTRY',
+        title: 'Why Swallowing Herbal Capsules Directly With Coffee Reduces Potency.',
+        paragraphs: [
+          'Across Malaysia, morning routines revolve around thick kopi O kaw, teh tarik, or iced espresso. Traditional herbalists warn against washing down Tongkat Ali or Tribulus capsules directly with coffee—and modern nutritional chemistry confirms why: condensed tannins and chlorogenic acids readily chelate trace minerals such as Zinc Bisglycinate and slow alkaloid transport across the gut lining.',
+          'The practical solution requires zero sacrifice. Enjoy your morning kopi or afternoon teh tarik normally, then allow at least 60 minutes before swallowing your Horsemen, Hammer of Thor, or Grow XL capsule with 300ml of plain water.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 02 · FRESH COCONUT WATER (AIR KELAPA) & SUGARCANE JUICE (AIR TEBU)',
+        title: 'Understanding Diuretic Dilution Versus Traditional Pantang Larang Folklore.',
+        paragraphs: [
+          'One of the most searched questions among Malaysian supplement buyers is whether drinking air kelapa muda or air tebu completely neutralizes herbal capsules. Biochemically, fresh coconut water does not chemically destroy Tongkat Ali quassinoids or Maca macamides—however, its high potassium content acts as a mild natural diuretic that accelerates renal clearance if consumed right alongside a dose.',
+          'Similarly, heavy sugarcane juice spikes insulin rapidly, triggering post-meal drowsiness that masks subtle herbal vitality gains. Space coconut water or sweet roadside drinks by 2 hours from capsule intake and keep plain water as your primary chaser.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 03 · ICED DRINKS VS. WARM WATER & MEAL TIMING IN MALAYSIA',
+        title: 'Optimizing Gastric Emptying for Both Adaptogens and Amino Acids.',
+        paragraphs: [
+          'Swallowing plant-cellulose HPMC capsules with freezing ice-cold teh ais can briefly constrict gastric motility and delay capsule disintegration. Room-temperature or gently warm plain water (300ml) dissolves the shell cleanly within 12 to 18 minutes.',
+          'Match food timing to the specific formula: adaptogenic blends (Horsemen, Hammer of Thor, Grow XL) absorb smoothly 30 to 45 minutes after a balanced protein-and-fat meal, whereas amino-acid nitric oxide capsules (Magnum Pump XR) perform best on a lighter stomach 45 minutes before workouts or evening activity.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 04 · ALCOHOL, LATE-NIGHT MAMAK MEALS & SLEEP RECOVERY',
+        title: 'Three Lifestyle Habits That Multiply Your RM 159 Bottle Output.',
+        paragraphs: [
+          'Heavy late-night fried mamak suppers at 1:00 AM and excessive alcohol intake suppress overnight natural testosterone recovery far more than any minor daytime beverage slip. Shifting heavy dinners before 9:00 PM and securing 7 hours of uninterrupted sleep lets standardized botanicals express their full stamina benefit.',
+          'Need personalized timing guidance for your shift schedule or fasting routine? Message the Kuala Lumpur Onyxmen desk directly on WhatsApp +60 14-298 5919.',
+        ],
+      },
+    ],
+    protocolSteps: [
+      { code: 'DIET-01 · BUFFER', title: 'Keep a Strict 60-Min Gap From Kopi O & Teh Tarik', metric: '60-Min Rule', desc: 'Prevents coffee and tea tannins from binding chelated Zinc and botanical actives.' },
+      { code: 'DIET-02 · WATER', title: 'Swallow Every Capsule With 300ml Room-Temp Plain Water', metric: '300ml Plain H2O', desc: 'Ensures rapid 12–18 minute HPMC capsule opening without gastric chill.' },
+      { code: 'DIET-03 · AIR KELAPA', title: 'Space Coconut Water & Sugarcane Juice by 2 Hours', metric: '2-Hour Window', desc: 'Prevents rapid diuretic washout and mid-afternoon blood-sugar fatigue.' },
+      { code: 'DIET-04 · TIMING', title: 'Post-Meal for Herbs vs. Light Stomach for Nitric Oxide', metric: 'Formula-Specific', desc: 'Match meal spacing to Horsemen/Hammer/Grow XL vs. Magnum Pump XR.' },
+      { code: 'DIET-05 · SLEEP', title: 'Finish Heavy Meals 2.5 Hours Before Bedtime', metric: 'Peak Recovery', desc: 'Protects nocturnal hormonal recovery and maximizes every daily capsule.' },
+    ],
+    faqs: [
+      { questionEn: 'Can I drink kopi O or teh tarik while taking Tongkat Ali or Horsemen in Malaysia?', answerEn: 'Yes. You do not need to quit coffee or tea—simply leave a 60-minute gap before or after swallowing your capsule so tannins do not reduce mineral and herbal absorption.' },
+      { questionEn: 'Does drinking coconut water (air kelapa) cancel out herbal vitality capsules?', answerEn: 'Coconut water does not destroy the herbs permanently, but its strong potassium diuretic effect speeds fluid clearance. Spacing air kelapa by 2 hours from your capsule avoids dilution.' },
+      { questionEn: 'Should I take herbal capsules with ice-cold water or warm water?', answerEn: 'Use 300ml of room-temperature or warm plain water so the plant-based HPMC capsule shell dissolves smoothly and rapidly.' },
+      { questionEn: 'Do all four Onyxmen formulas follow the exact same meal rule?', answerEn: 'Horsemen, Hammer of Thor, and Grow XL absorb best 30–45 minutes after a meal with healthy fats, while Magnum Pump XR (L-Arginine + L-Citrulline) absorbs fastest 45 minutes before training on a lighter stomach.' },
+    ],
+  },
+  {
+    guideNumber: 25,
+    microStep: 'ONYX-STD',
+    guideCode: 'GUIDE-25 · MAGNUM PUMP XR GYM & NITRIC OXIDE REVIEW',
+    slug: 'magnum-pump-xr-review-nitric-oxide-gym-malaysia',
+    canonicalEnPath: '/guides/magnum-pump-xr-review-nitric-oxide-gym-malaysia/',
+    alternateMsPath: '/ms/panduan/review-magnum-pump-xr-malaysia-suplemen-gym-nitrik-oksida/',
+    enOutputPaths: ['guides/magnum-pump-xr-review-nitric-oxide-gym-malaysia/index.html'],
+    watermark: 'MAGNUM REVIEW 25',
+    primaryProductSlug: 'magnum-pump-xr',
+    heroImage: '/assets/products/magnum-pump-xr-stage.webp',
+    portraitImage: '/assets/products/magnum-pump-xr-portrait.webp',
+    publishedDate: '2026-11-24T08:00:00+08:00',
+    updatedDate: '2026-11-24T08:00:00+08:00',
+    readingTime: '11 Min Nitric Oxide & Gym Review',
+    seoTitle: 'Magnum Pump XR Review Malaysia 2026 [Nitric Oxide Gym Guide]',
+    metaDescription: '✓ Honest Magnum Pump XR Review Malaysia 2026 (30 Black Caps): L-Arginine + L-Citrulline nitric oxide blood-flow timing for gym & stamina. RM159 / RM286 COD.',
+    kicker: 'ONYX-STD · PROTOCOL GUIDE 25 · STIMULANT-FREE NITRIC OXIDE PRE-WORKOUT & CIRCULATION REVIEW',
+    headline: 'Magnum Pump XR Review Malaysia 2026: <span class="foil-champagne-text">L-Arginine, Gym Pump &amp; Vascular Stamina.</span>',
+    taxonomyStrip: [
+      '01 · FORMAT: 30 EXTENDED-RELEASE BLACK CAPSULES (600MG)',
+      '02 · VASCULAR ENGINE: L-ARGININE + L-CITRULLINE MALATE',
+      '03 · ZERO CAFFEINE CRASH: SAFE FOR EVENING GYM SESSIONS',
+      '04 · OFFICIAL MALAYSIA PRICE: RM 159 / 2 FOR RM 286 COD',
+    ],
+    executiveSummary: 'A rigorous review of Magnum Pump XR Pro Series (30 Black Capsules x 600mg, SKU ONYX-MP-30) for Malaysian gym athletes, futsal players, and evening trainers seeking stimulant-free nitric oxide vasodilation without 300mg pre-workout caffeine insomnia.',
+    telemetry: [
+      { key: '01 · CAPSULE SPEC', val: '30 Black Caps x 600mg', sub: 'Extended-release amino & black ginger matrix' },
+      { key: '02 · PRIMARY PATHWAY', val: 'Nitric Oxide (NO)', sub: 'Dual L-Arginine + L-Citrulline endothelial support' },
+      { key: '03 · CAFFEINE LEVEL', val: '0mg Stimulants', sub: 'Ideal for 8:00 PM – 10:00 PM Malaysia gym sessions' },
+      { key: '04 · COD PRICING', val: 'RM 159 / RM 286 / RM 405', sub: 'Discreet nationwide COD via onyxmen.my' },
+    ],
+    pinnedSummaryBullets: [
+      'Magnum Pump XR (SKU ONYX-MP-30) uses dual L-Arginine and L-Citrulline Malate plus Black Ginger (Kaempferia parviflora) to sustain endothelial nitric oxide flow',
+      'Because it contains 0mg synthetic caffeine or DMAA, Malaysian men training at 8:00 PM or 9:00 PM get strong vascular muscle pumps without ruining midnight sleep',
+      'Black pepper extract (Bioperine) supports amino-acid uptake across a 30-day cycle at RM 5.30/day (or RM 4.77/day on the 2-bottle RM 286 bundle)',
+      'Pairs cleanly with daily hydration and electrolytes for weight training, badminton, futsal, and evening endurance',
+    ],
+    chapters: [
+      {
+        kicker: 'CHAPTER 01 · WHY STIMULANT-FREE NITRIC OXIDE BEATS HIGH-CAFFEINE POWDERS',
+        title: 'Solving the Late-Evening Malaysian Gym Insomnia Problem.',
+        paragraphs: [
+          'Most Malaysian working professionals hit the gym, badminton court, or futsal pitch between 7:30 PM and 10:00 PM after KL or JB traffic clears. Scooping standard commercial pre-workout powders loaded with 300mg of caffeine at 8:00 PM wrecks deep sleep until 3:00 AM, sabotaging muscle repair and next-day testosterone output.',
+          'Magnum Pump XR (30 Black Capsules x 600mg, SKU ONYX-MP-30) takes a smarter physiological route: 0mg caffeine, anchored instead by L-Arginine HCl, L-Citrulline Malate, Thai Black Ginger (Kaempferia parviflora), and Bioperine to drive steady blood-flow vasodilation without nervous jitters.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 02 · DUAL L-ARGININE + L-CITRULLINE EXTENDED-RELEASE SYNERGY',
+        title: 'Why Combining Both Amino Acids Sustains Vascular Flow Longer.',
+        paragraphs: [
+          'Standalone L-Arginine peaks quickly but faces heavy first-pass breakdown in the liver. Pairing L-Arginine with L-Citrulline Malate bypasses hepatic arginase degradation, converting steadily inside the kidneys into sustained plasma arginine and continuous nitric oxide synthesis.',
+          'Adding methoxyflavone-rich Black Ginger enhances micro-circulation warmth and aerobic endurance—delivering cleaner vascular fullness during compound lifts as well as dependable evening physical stamina.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 03 · OPTIMAL PRE-TRAINING & REST-DAY DOSING SCHEDULE',
+        title: 'Maximizing All 30 Black Capsules Across a 30-Day Fitness Block.',
+        paragraphs: [
+          'On training days (gym, running, futsal, or martial arts), take 1 black capsule with 350ml of water 40 to 45 minutes prior to warm-up on a lightly digested stomach (around 90 minutes after your previous meal).',
+          'On non-training recovery days, taking 1 capsule in the late afternoon supports baseline endothelial elasticity and nutrient delivery to sore muscle fibers. Consistent daily circulation conditioning outperforms sporadic single-day dosing.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 04 · MAGNUM PUMP XR VS. GROW XL & OFFICIAL RM 159 COD ORDERING',
+        title: 'Choosing Vascular Flow Versus Endocrine Herbal Conditioning.',
+        paragraphs: [
+          'Choose Magnum Pump XR if your top priority is vascular blood flow, gym muscle pumps, and caffeine-free evening stamina. Choose Grow XL if your primary goal is all-day hormonal drive and work-fatigue resilience via Tongkat Ali and Maca.',
+          'Official Malaysia stock ships from Kuala Lumpur at RM 159.00 (1 Bottle, 30 days), RM 286.00 (2 Bottles, 60 days, 10% OFF + Free COD), and RM 405.00 (3 Bottles, 90 days, 15% OFF) with plain-box courier inspection via onyxmen.my or WhatsApp +60 14-298 5919.',
+        ],
+      },
+    ],
+    protocolSteps: [
+      { code: 'MPX-01 · PRE-GYM', title: 'Take 1 Black Capsule 40–45 Min Before Training', metric: '600mg NO Matrix', desc: 'Allows L-Arginine and L-Citrulline to peak right as working sets begin.' },
+      { code: 'MPX-02 · NO CAFFEINE', title: 'Train After 8:00 PM With Zero Sleep Disruption', metric: '0mg Stimulants', desc: 'Clean vasodilation without jitters, crashes, or 3:00 AM insomnia.' },
+      { code: 'MPX-03 · FLUIDS', title: 'Pair With 350ml Water & Electrolytes During Sweat', metric: 'Plasma Volume', desc: 'Nitric oxide muscle pumps require hydrated blood plasma in humid gyms.' },
+      { code: 'MPX-04 · REST DAY', title: 'Take 1 Capsule Late Afternoon on Recovery Days', metric: '30-Day Cycle', desc: 'Supports continuous microvascular flow and faster DOMS recovery.' },
+      { code: 'MPX-05 · RESERVE', title: 'Save RM 32 With 60-Day 2-Bottle Pack (RM 286 COD)', metric: 'RM 4.77 / Day', desc: 'Free discreet OM Fulfilment COD across Peninsular Malaysia, Sabah & Sarawak.' },
+    ],
+    faqs: [
+      { questionEn: 'Does Magnum Pump XR contain caffeine or cause jitters at night?', answerEn: 'No. Magnum Pump XR is 100% stimulant-free (0mg caffeine), making it ideal for Malaysian men who train in the evening without disturbing sleep.' },
+      { questionEn: 'How long before a gym workout should I take Magnum Pump XR?', answerEn: 'Take 1 black capsule with 350ml of plain water 40 to 45 minutes before starting your gym session or physical activity.' },
+      { questionEn: 'What makes Magnum Pump XR different from Grow XL or Horsemen?', answerEn: 'Magnum Pump XR focuses primarily on Nitric Oxide blood-flow vasodilation using L-Arginine, L-Citrulline Malate, and Black Ginger, whereas Grow XL and Horsemen center on Tongkat Ali and Maca endocrine stamina.' },
+      { questionEn: 'Where can I buy authentic Magnum Pump XR in Malaysia with Cash On Delivery?', answerEn: 'Order directly from onyxmen.my or WhatsApp +60 14-298 5919 at RM 159 (1 bottle), RM 286 (2 bottles, -10% Free COD), or RM 405 (3 bottles, -15%) in unmarked plain packaging.' },
+    ],
+  }
+);
+
 export function renderAllGuidesCrossNavigationSection(currentSlug = '') {
   const rowsHtml = GUIDE_DOSSIERS.map((g) => {
     const isCurrent = g.slug === currentSlug;
@@ -4484,20 +4836,7 @@ export function renderMasterGuidesIndexPage() {
           ${esc(g.executiveSummary)}
         </p>
 
-        <div style="border-top:1px solid rgba(212,175,55,0.28);margin-top:0.5rem;padding-top:0.65rem;">
-          <div style="font-size:0.72rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--gold-champagne);margin-bottom:0.4rem;">
-            CORE PROTOCOL TAKEAWAYS:
-          </div>
-          ${g.pinnedSummaryBullets
-            .slice(0, g.guideNumber <= 6 ? 1 : 0)
-            .map(
-              (b) => `
-            <div style="font-size:0.84rem;color:var(--text-silk-ivory);padding:0.28rem 0;">
-              ✓ ${esc(b)}
-            </div>`
-            )
-            .join('\n')}
-        </div>
+
 
         <div style="display:flex;flex-wrap:wrap;gap:0.85rem;padding-top:0.75rem;">
           <a href="${esc(g.canonicalEnPath)}" class="cta-foil-primary">

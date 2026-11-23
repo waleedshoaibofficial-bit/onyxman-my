@@ -48,6 +48,14 @@ const LASTMOD_DATE = '2026-11-05';
 const UPDATED_GUIDES_DATE = '2026-11-10';
 const WAVE2_GUIDES_DATE = '2026-11-11';
 const WAVE3_GUIDES_DATE = '2026-11-13';
+const WAVE5_GUIDES_DATE = '2026-11-24';
+const WAVE5_GUIDE_ROUTES = new Set([
+  '/guides/', '/ms/panduan/',
+  '/guides/grow-xl-review-malaysia-real-buyer-results-guide/', '/ms/panduan/review-grow-xl-malaysia-pengalaman-pengguna-dan-kesan/',
+  '/guides/original-mens-vitality-supplement-price-guide-malaysia-2026/', '/ms/panduan/senarai-harga-hammer-of-thor-horsemen-grow-xl-original-malaysia/',
+  '/guides/herbal-vitality-capsule-diet-caffeine-rules-malaysia/', '/ms/panduan/pantang-larang-makan-kapsul-herba-lelaki-kopi-air-kelapa-malaysia/',
+  '/guides/magnum-pump-xr-review-nitric-oxide-gym-malaysia/', '/ms/panduan/review-magnum-pump-xr-malaysia-suplemen-gym-nitrik-oksida/',
+]);
 const WAVE4_GUIDES_DATE = '2026-11-21';
 const WAVE4_GUIDE_ROUTES = new Set([
   '/guides/', '/ms/panduan/',
@@ -554,8 +562,10 @@ function renderUrlsetXml(entries, bannerComment) {
         )
         .join('\n');
 
-      const routeLastmod = WAVE4_GUIDE_ROUTES.has(entry.routePath)
-        ? WAVE4_GUIDES_DATE
+      const routeLastmod = WAVE5_GUIDE_ROUTES.has(entry.routePath)
+        ? WAVE5_GUIDES_DATE
+        : WAVE4_GUIDE_ROUTES.has(entry.routePath)
+          ? WAVE4_GUIDES_DATE
         : WAVE3_GUIDE_ROUTES.has(entry.routePath)
           ? WAVE3_GUIDES_DATE
         : WAVE2_GUIDE_ROUTES.has(entry.routePath)
@@ -599,11 +609,11 @@ function buildSitemapIndexXml() {
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>https://www.onyxmen.my/sitemap-en.xml</loc>
-    <lastmod>${WAVE4_GUIDES_DATE}</lastmod>
+    <lastmod>${WAVE5_GUIDES_DATE}</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://www.onyxmen.my/sitemap-ms.xml</loc>
-    <lastmod>${WAVE4_GUIDES_DATE}</lastmod>
+    <lastmod>${WAVE5_GUIDES_DATE}</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://www.onyxmen.my/sitemap-images.xml</loc>
@@ -867,6 +877,10 @@ All four Onyxmen formulations share a uniform price structure so Malaysian buyer
 - [Hammer of Thor 20-Veg-Capsule Dosage Guide Malaysia (EN)](https://www.onyxmen.my/guides/hammer-of-thor-20-veg-capsule-dosage-guide-malaysia/) | [BM](https://www.onyxmen.my/ms/panduan/panduan-cara-makan-hammer-of-thor-20-kapsul-malaysia/)
 - [Night-Shift, Driving & Gym Stamina Supplement Guide Malaysia (EN)](https://www.onyxmen.my/guides/night-shift-fatigue-gym-stamina-supplement-routine-malaysia/) | [BM](https://www.onyxmen.my/ms/panduan/panduan-tenaga-lelaki-kerja-syif-malam-dan-stamina-malaysia/)
 - [Malaysia Botanical Supplement Standardization Dataset 2026 (EN)](https://www.onyxmen.my/guides/malaysia-botanical-supplement-standardization-dataset-2026/) | [BM](https://www.onyxmen.my/ms/panduan/dataset-piawaian-suplemen-botani-lelaki-malaysia-2026/) | [JSON](https://www.onyxmen.my/assets/data/malaysia-supplement-authenticity-2026.json) | [CSV](https://www.onyxmen.my/assets/data/malaysia-supplement-authenticity-2026.csv)
+- [Grow XL / GrowXL Review Malaysia 2026 (EN)](https://www.onyxmen.my/guides/grow-xl-review-malaysia-real-buyer-results-guide/) | [BM](https://www.onyxmen.my/ms/panduan/review-grow-xl-malaysia-pengalaman-pengguna-dan-kesan/)
+- [Original Men's Supplement Price Guide Malaysia 2026 (EN)](https://www.onyxmen.my/guides/original-mens-vitality-supplement-price-guide-malaysia-2026/) | [BM](https://www.onyxmen.my/ms/panduan/senarai-harga-hammer-of-thor-horsemen-grow-xl-original-malaysia/)
+- [Herbal Capsule Diet & Caffeine Rules Malaysia (EN)](https://www.onyxmen.my/guides/herbal-vitality-capsule-diet-caffeine-rules-malaysia/) | [BM](https://www.onyxmen.my/ms/panduan/pantang-larang-makan-kapsul-herba-lelaki-kopi-air-kelapa-malaysia/)
+- [Magnum Pump XR Nitric Oxide Gym Review Malaysia 2026 (EN)](https://www.onyxmen.my/guides/magnum-pump-xr-review-nitric-oxide-gym-malaysia/) | [BM](https://www.onyxmen.my/ms/panduan/review-magnum-pump-xr-malaysia-suplemen-gym-nitrik-oksida/)
 - [Discreet Packaging & COD Policy](https://www.onyxmen.my/discreet-shipping/)
 - [Complete AI Knowledge Encyclopedia (llms-full.txt)](https://www.onyxmen.my/llms-full.txt)
 

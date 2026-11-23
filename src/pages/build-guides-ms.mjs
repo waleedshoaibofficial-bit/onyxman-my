@@ -2849,6 +2849,290 @@ BM_GUIDE_DOSSIERS.push(
   }
 );
 
+
+BM_GUIDE_DOSSIERS.push(
+  {
+    microStep: 'ONYX-STD',
+    guideNumber: 22,
+    guideCode: 'PANDUAN-BM-22',
+    id: 'grow-xl-review-malaysia-real-buyer-results-guide',
+    slug: 'review-grow-xl-malaysia-pengalaman-pengguna-dan-kesan',
+    canonicalMsPath: '/ms/panduan/review-grow-xl-malaysia-pengalaman-pengguna-dan-kesan/',
+    canonicalEnPath: '/guides/grow-xl-review-malaysia-real-buyer-results-guide/',
+    msOutputPaths: [
+      'ms/guides/grow-xl-review-malaysia-real-buyer-results-guide/index.html',
+      'ms/panduan/review-grow-xl-malaysia-pengalaman-pengguna-dan-kesan/index.html',
+    ],
+    defaultProduct: 'grow-xl',
+    heroVisualWebp: '/assets/products/grow-xl-stage.webp',
+    heroVisualPng: '/assets/products/grow-xl-stage.png',
+    watermarkText: 'REVIEW GROW XL 22',
+    readingTimeMinutes: 12,
+    publishedDate: '2026-11-24',
+    updatedDate: '2026-11-24',
+    seoTitle: 'Review Grow XL Malaysia 2026 [Kesan Sebenar & 30 Kapsul]',
+    metaDescription: '✓ Review jujur Grow XL / GrowXL Malaysia 2026: bahan Tongkat Ali & Maca, garis masa kesan 7–30 hari, cara elak tiruan & harga rasmi COD RM159 / RM286.',
+    kicker: 'ONYX-STD · PANDUAN PROTOKOL 22 · ULASAN JUJUR FORMULASI 30 KAPSUL & PENGALAMAN PEMBELI MALAYSIA',
+    headlineHtml: 'Review Grow XL Malaysia 2026: <span class="foil-champagne-text">Kesan Sebenar, Bahan &amp; Panduan Pembeli.</span>',
+    leadSummary: 'Penilaian telus terhadap Grow XL / GrowXL for Men (30 Kapsul, SKU ONYX-GX-30) di Malaysia—mengupas garis masa kesan realistik Hari 1 hingga Hari 30, perbezaan ketulenan herba berbanding pil tiruan dalam talian, serta nilai pakej COD RM 159 dan RM 286.',
+    telemetry: [
+      { label: '01 · SPESIFIKASI BOTOL', val: '30 Kapsul x 550mg', sub: 'Bekalan penuh kitaran harian 1 bulan kalendar' },
+      { label: '02 · TERAS HERBA', val: 'Tongkat Ali + Maca', sub: 'Tiada dadah sintetik tersembunyi atau debaran jantung' },
+      { label: '03 · GARIS MASA KESAN', val: 'Minggu 1 – Minggu 4', sub: 'Tenaga siang, pemulihan badan & stamina lebih stabil' },
+      { label: '04 · HARGA & COD', val: 'RM 159 / RM 286 / RM 405', sub: 'Semak botol kedap dahulu baru bayar kepada kurier' },
+    ],
+    pinnedSummaryTitle: 'Ringkasan Ulasan Jujur: Mengapa Grow XL Menjadi Pilihan Kitaran Harian 30 Hari Di Malaysia',
+    pinnedSummaryCopy: 'Grow XL tulen (SKU ONYX-GX-30) direka untuk pembinaan tenaga botani yang berterusan selama 30 hari—bukan bahan kimia segera yang berbahaya. Dengan 30 kapsul sebotol pada harga RM 159 (atau RM 4.77 sehari dengan pakej 2 botol RM 286), ia menawarkan nisbah nilai harian paling praktikal untuk lelaki bekerja di Malaysia.',
+    chapters: [
+      {
+        code: 'BAB 01 · APA YANG BENAR-BENAR DIRASAI PENGGUNA DARI MINGGU 1 HINGGA MINGGU 4',
+        title: 'Membezakan Realiti Herba Adaptogenik Daripada Iklan Melampau Di Blog Lama',
+        body: 'Ramai lelaki Malaysia yang mencari review Grow XL terkeliru antara blog lama yang menjanjikan perubahan mustahil dalam satu malam dengan komen negatif mangsa pil tiruan murah. Bagi botol Grow XL Original (30 Kapsul x 550mg), fasa Minggu 1 menumpukan pada sokongan metabolisme tenaga harian tanpa rasa berdebar atau sakit kepala. Memasuki Minggu 2 hingga Minggu 4, pengambilan konsisten 1 kapsul selepas sarapan membantu daya tahan fizikal petang, pemulihan keletihan kerja, dan keyakinan tenaga malam yang lebih mantap.',
+      },
+      {
+        code: 'BAB 02 · KUALITI EKSTRAK 550MG & SEMAKAN KESELAMATAN BOTOL ASLI',
+        title: 'Mengapa Kiraan 30 Kapsul Kedap Induksi Melindungi Pengguna Malaysia',
+        body: 'Formulasi asal Grow XL menggabungkan ekstrak berpiawai Tongkat Ali Malaysia dan Akar Maca Peru bersama nutrien aliran darah tanpa bahan kimia terlarang seperti sildenafil tersembunyi. Sebelum menerima sebarang bungkusan, sentiasa rujuk senarai semakan ketulenan di /ms/panduan/grow-xl-original-vs-tiruan-malaysia/—stok sah hanya didatangkan dalam botol kilang kedap 30 kapsul, bukannya pek kepingan blister 6 atau 10 biji.',
+      },
+      {
+        code: 'BAB 03 · SIAPA YANG PALING SESUAI MEMILIH GROW XL BERBANDING FORMULA LAIN',
+        title: 'Menilai Rutin Harian Lelaki Di Lembah Klang, Johor, Pulau Pinang, Sabah & Sarawak',
+        body: 'Grow XL direka khusus untuk lelaki profesional, bapa bekerja, dan individu aktif berumur 25 hingga 55 tahun yang mahukan rutin mudah 1 kapsul pagi setiap hari selama sebulan penuh. Berbanding formula 20 kapsul seperti Horsemen atau Hammer of Thor, Grow XL memberikan 50% lebih banyak kapsul pada harga seunit yang sama (RM 159.00 sebotol atau RM 5.30 sehari).',
+      },
+      {
+        code: 'BAB 04 · KOS SEBENAR 2026 & JAMINAN SEMAK BOTOL DAHULU BARU BAYAR (COD)',
+        title: 'Tempahan Tanpa Risiko Bayaran Awal Ke Seluruh 16 Negeri Malaysia',
+        body: 'Harga rasmi melalui onyxmen.my kekal telus tanpa caj tersembunyi: 1 Botol (30 Hari) RM 159.00, 2 Botol (60 Hari) RM 286.00 (jimat RM 32 + Pos COD Percuma), dan 3 Botol (90 Hari) RM 405.00 (jimat RM 72). Bungkusan dihantar dalam kotak polos OM Fulfilment Logistics dan boleh disahkan terus melalui WhatsApp +60 14-298 5919.',
+      },
+    ],
+    protocolLedgerRows: [
+      { code: 'GXR-BM-01 · SEMAK', title: 'Sahkan Botol 30 Kapsul & Seal Induksi Ketika COD', body: 'Rujuk panduan /ms/panduan/grow-xl-original-vs-tiruan-malaysia/ sebelum membayar kurier.', meta: '30 Kapsul Asli' },
+      { code: 'GXR-BM-02 · PAGI', title: 'Ambil 1 Kapsul 30 Minit Selepas Sarapan Pagi', body: 'Penyerapan selesa bersama hidangan pagi Malaysia tanpa pedih perut.', meta: '1 Kapsul / Hari' },
+      { code: 'GXR-BM-03 · REKOD', title: 'Pantau Stamina Petang & Kualiti Tidur Setiap Minggu', body: 'Herba adaptogenik membina kesan mampan dari Hari Ke-7 hingga Hari Ke-30.', meta: 'Kitaran 30 Hari' },
+      { code: 'GXR-BM-04 · AIR', title: 'Minum 2.5L Hingga 3.0L Air Kosong Setiap Hari', body: 'Menyokong peredaran darah sihat dalam cuaca panas lembap Malaysia.', meta: 'Hidrasi Optimum' },
+      { code: 'GXR-BM-05 · JIMAT', title: 'Pilih Pakej 2 Botol (60 Hari) RM 286 COD Percuma', body: 'Turunkan kos harian kepada RM 4.77 sekapsul dengan diskaun 10% segera.', meta: 'RM 286 · -10%' },
+      { code: 'GXR-BM-06 · PRIVASI', title: 'Kotak Polos OM Fulfilment Tanpa Nama Produk', body: 'Penghantaran pantas ke seluruh Semenanjung, Sabah dan Sarawak.', meta: '100% Rahsia' },
+    ],
+    faqs: [
+      { q: 'Adakah Grow XL memberi kesan serta-merta dalam satu malam?', a: 'Tidak. Suplemen botani tulen tanpa bahan kimia terlarang tidak bertindak seperti ubat sintetik segera. Grow XL membina stamina, tenaga harian, dan pemulihan secara semula jadi sepanjang Hari Ke-7 hingga Hari Ke-30.' },
+      { q: 'Berapa biji kapsul terdapat dalam sebotol Grow XL Original?', a: 'Sebotol Grow XL / GrowXL Original mengandungi tepat 30 kapsul 550mg yang mencukupi untuk kitaran harian penuh selama 30 hari.' },
+      { q: 'Bagaimana saya boleh mengelakkan Grow XL tiruan ketika membeli online?', a: 'Tempah terus di onyxmen.my menggunakan COD semak dahulu, pastikan botol mempunyai seal induksi kilang utuh, 30 kapsul penuh, dan cetakan nombor kelompok yang jelas.' },
+      { q: 'Berapakah kos harian jika saya memilih pakej 2 botol Grow XL RM 286?', a: 'Dengan 60 kapsul pada harga RM 286, kos harian anda hanyalah RM 4.77 sehari termasuk penghantaran COD bungkusan rahsia percuma ke seluruh Malaysia.' },
+    ],
+  },
+  {
+    microStep: 'ONYX-STD',
+    guideNumber: 23,
+    guideCode: 'PANDUAN-BM-23',
+    id: 'original-mens-vitality-supplement-price-guide-malaysia-2026',
+    slug: 'senarai-harga-hammer-of-thor-horsemen-grow-xl-original-malaysia',
+    canonicalMsPath: '/ms/panduan/senarai-harga-hammer-of-thor-horsemen-grow-xl-original-malaysia/',
+    canonicalEnPath: '/guides/original-mens-vitality-supplement-price-guide-malaysia-2026/',
+    msOutputPaths: [
+      'ms/guides/original-mens-vitality-supplement-price-guide-malaysia-2026/index.html',
+      'ms/panduan/senarai-harga-hammer-of-thor-horsemen-grow-xl-original-malaysia/index.html',
+    ],
+    defaultProduct: 'horsemen',
+    heroVisualWebp: '/assets/products/lineup-hero-stage.webp',
+    heroVisualPng: '/assets/products/lineup-hero-stage.png',
+    watermarkText: 'SENARAI HARGA 2026',
+    readingTimeMinutes: 10,
+    publishedDate: '2026-11-24',
+    updatedDate: '2026-11-24',
+    seoTitle: 'Senarai Harga Hammer of Thor, Horsemen & Grow XL Malaysia 2026',
+    metaDescription: '✓ Senarai harga rasmi 2026 Hammer of Thor, Horsemen, Grow XL & Magnum Pump XR Original Malaysia: 1 RM159, 2 RM286 (-10% Pos Percuma), 3 RM405 (-15%) COD.',
+    kicker: 'ONYX-STD · PANDUAN PROTOKOL 23 · SENARAI HARGA RASMI 2026 & AUDIT KOS HARIAN MALAYSIA',
+    headlineHtml: 'Senarai Harga Original Malaysia 2026: <span class="foil-champagne-text">RM 159 vs RM 286 vs RM 405 COD.</span>',
+    leadSummary: 'Jadual harga rasmi 2026 yang telus bagi keempat-empat botol tulen Onyxmen Malaysia—Horsemen, Hammer of Thor, Grow XL, dan Magnum Pump XR—serta sebab ekonomi di sebalik bahaya stok tiruan terlalu murah bawah RM 70.',
+    telemetry: [
+      { label: '01 · PAKEJ 1 BOTOL', val: 'RM 159.00 MYR', sub: 'Harga seragam bagi semua 4 formulasi rasmi' },
+      { label: '02 · PAKEJ 2 BOTOL', val: 'RM 286.00 (-10%)', sub: 'Jimat RM 32 daripada RM 318 + Pos COD Percuma' },
+      { label: '03 · PAKEJ 3 BOTOL', val: 'RM 405.00 (-15%)', sub: 'Jimat RM 72 daripada RM 477 + Keutamaan VIP' },
+      { label: '04 · BAYARAN SELAMAT', val: 'COD Bayar Sampai', sub: 'Tiada risiko pindahan wang awal ke seluruh 16 negeri' },
+    ],
+    pinnedSummaryTitle: 'Ringkasan Harga 2026: Cara Membaca Nilai Sebenar Sekapsul & Mengesan Harga Tiruan',
+    pinnedSummaryCopy: 'Kesemua empat botol tulen Onyxmen ditetapkan pada harga rasmi RM 159 (1 Botol), RM 286 (2 Botol, -10% + Pos Percuma), dan RM 405 (3 Botol, -15%). Kos sebenar jatuh serendah RM 4.50 sehari sambil memastikan anda tidak terjerat dengan pil tiruan murah yang dicampur bahan terlarang.',
+    chapters: [
+      {
+        code: 'BAB 01 · PECAHAN KOS SEBOTOL DAN KOS SEHARI BAGI 4 FORMULASI RASMI',
+        title: 'Membandingkan Nilai Ringgit Antara Formula 20 Kapsul Dan 30 Kapsul',
+        body: 'Pembeli di Malaysia sering melihat perbezaan harga melampau di pasaran atas talian antara RM 35 hingga RM 220 bagi nama produk yang sama. Di Onyxmen Malaysia, keempat-empat formulasi mempunyai jadual harga seragam: RM 159.00 (1 Botol), RM 286.00 (2 Botol, diskaun 10% daripada RM 318.00 berserta COD percuma), dan RM 405.00 (3 Botol, diskaun 15% daripada RM 477.00). Bagi botol 30 kapsul (Grow XL dan Magnum Pump XR), kos sehari ialah RM 5.30 (1 botol), RM 4.77 (2 botol), dan RM 4.50 (3 botol). Bagi botol 20 kapsul pekat (Horsemen dan Hammer of Thor), kos sehari ialah RM 7.95 (1 botol), RM 7.15 (2 botol), dan RM 6.75 (3 botol).',
+      },
+      {
+        code: 'BAB 02 · MENGAPA HARGA BAWAH RM 70 MENJADI AMARAN MERAH TIRUAN',
+        title: 'Realiti Kos Ekstrak Herba Berpiawai Berbanding Serbuk Tiruan Murah',
+        body: 'Kos bahan mentah ekstrak air Tongkat Ali Malaysia 100:1, Tribulus 60% Saponin, L-Citrulline Malate, sarung kapsul vegetarian HPMC kalis lembap, serta penghantaran sejuk-kering tidak memungkinkan sebotol produk tulen dijual pada harga RM 30 atau RM 50. Stok terlalu murah lazimnya mengandungi sama ada serbuk kanji kosong tanpa kesan atau bahan kimia sintetik haram yang memudaratkan jantung dan buah pinggang.',
+      },
+      {
+        code: 'BAB 03 · STRATEGI PAKEJ 2 BOTOL (RM 286) & 3 BOTOL (RM 405) UNTUK PENJIMATAN',
+        title: 'Mengapa Pembeli Berpengalaman Di Malaysia Terus Memilih Kitaran 40–90 Hari',
+        body: 'Membeli 1 botol dua kali secara berasingan menelan kos RM 318.00 berbanding RM 286.00 sekali gus untuk Pakej 2 Botol—anda terus jimat RM 32.00 beserta pos percuma. Bagi pelanggan tetap dari Selangor, Johor, Kelantan, Sabah, dan Sarawak, Pakej 3 Botol RM 405.00 memberi penjimatan RM 72.00 penuh untuk bekalan 60 hingga 90 hari tanpa putus.',
+      },
+      {
+        code: 'BAB 04 · CARA TEMPAH COD SEMAK DAHULU TANPA BAYARAN PENDAHULUAN',
+        title: 'Keselamatan Wang Pembeli Melalui Bungkusan Rahsia OM Fulfilment',
+        body: 'Elakkan membuat pindahan bank kepada akaun tidak sah. Semua pesanan melalui onyxmen.my atau WhatsApp +60 14-298 5919 menyokong bayaran tunai ketika terima barang (COD) di seluruh Semenanjung, Sabah, dan Sarawak dalam kotak polos tanpa sebarang tulisan produk.',
+      },
+    ],
+    protocolLedgerRows: [
+      { code: 'HRG-BM-01 · RASMI', title: 'Rujuk Harga Rasmi RM 159 / RM 286 / RM 405', body: 'Elakkan iklan meragukan di bawah RM 70 yang berisiko tinggi mengandungi bahan tiruan.', meta: 'Tarif Rasmi 2026' },
+      { code: 'HRG-BM-02 · HARIAN', title: 'Kira Nilai Sekapsul Mengikut Tempoh Kitaran Anda', body: 'Serendah RM 4.50 sehari untuk pakej 3 botol 30 kapsul.', meta: 'RM 4.50 – RM 7.95' },
+      { code: 'HRG-BM-03 · BEBAS', title: 'Harga Sama RM 159 Bagi Keempat-Empat Formulasi', body: 'Pilih Horsemen, Hammer of Thor, Grow XL, atau Magnum Pump XR ikut keperluan badan.', meta: '4 Pilihan SKU' },
+      { code: 'HRG-BM-04 · POS', title: 'Nikmati Penghantaran COD Percuma Pada Pakej 2 Botol', body: 'Tiada kos tersembunyi untuk Semenanjung, Sabah dan Sarawak pada pakej RM 286 & RM 405.', meta: 'Pos Percuma -10%' },
+      { code: 'HRG-BM-05 · SEMAK', title: 'Bayar Tunai Hanya Apabila Kotak Tiba Di Tangan Anda', body: 'Tiada risiko penipuan bayaran awal atas talian.', meta: '0% Risiko Awal' },
+      { code: 'HRG-BM-06 · MEJA KL', title: 'Sahkan Stok Hari Sama Melalui WhatsApp +60 14-298 5919', body: 'Pesanan sebelum 2:00 petang MYT diproses pada hari bekerja yang sama.', meta: 'Pos Hari Sama' },
+    ],
+    faqs: [
+      { q: 'Berapakah harga rasmi Hammer of Thor, Horsemen, Grow XL & Magnum Pump XR di Malaysia?', a: 'Keempat-empat botol tulen berkongsi senarai harga rasmi 2026 yang sama: RM 159 untuk 1 botol, RM 286 untuk 2 botol (Diskaun 10% + Pos COD Percuma), dan RM 405 untuk 3 botol (Diskaun 15%).' },
+      { q: 'Adakah penghantaran COD percuma untuk pakej 2 botol RM 286 ke Sabah dan Sarawak?', a: 'Ya. Pakej 2 botol RM 286 dan 3 botol RM 405 merangkumi penghantaran COD bungkusan rahsia percuma ke seluruh Semenanjung Malaysia, Sabah, dan Sarawak.' },
+      { q: 'Mengapa terdapat penjual di media sosial menjual pada harga RM 40 hingga RM 60?', a: 'Ekstrak herba tulen berpiawai tinggi seperti Tongkat Ali 100:1 dan Tribulus 60% Saponin tidak dapat dihasilkan pada harga jualan RM 40. Stok terlalu murah berisiko tinggi palsu atau tercemar bahan kimia.' },
+      { q: 'Bolehkah saya bayar tunai kepada posmen bila bungkusan sampai?', a: 'Ya. Anda boleh memilih kaedah Cash On Delivery (COD) di onyxmen.my atau melalui WhatsApp +60 14-298 5919 dan membayar secara tunai apabila kotak rahsia sampai di pintu anda.' },
+    ],
+  }
+);
+
+
+BM_GUIDE_DOSSIERS.push(
+  {
+    microStep: 'ONYX-STD',
+    guideNumber: 24,
+    guideCode: 'PANDUAN-BM-24',
+    id: 'herbal-vitality-capsule-diet-caffeine-rules-malaysia',
+    slug: 'pantang-larang-makan-kapsul-herba-lelaki-kopi-air-kelapa-malaysia',
+    canonicalMsPath: '/ms/panduan/pantang-larang-makan-kapsul-herba-lelaki-kopi-air-kelapa-malaysia/',
+    canonicalEnPath: '/guides/herbal-vitality-capsule-diet-caffeine-rules-malaysia/',
+    msOutputPaths: [
+      'ms/guides/herbal-vitality-capsule-diet-caffeine-rules-malaysia/index.html',
+      'ms/panduan/pantang-larang-makan-kapsul-herba-lelaki-kopi-air-kelapa-malaysia/index.html',
+    ],
+    defaultProduct: 'hammer-of-thor',
+    heroVisualWebp: '/assets/products/hammer-of-thor-stage.webp',
+    heroVisualPng: '/assets/products/hammer-of-thor-stage.png',
+    watermarkText: 'PANTANG LARANG 24',
+    readingTimeMinutes: 11,
+    publishedDate: '2026-11-24',
+    updatedDate: '2026-11-24',
+    seoTitle: 'Pantang Larang Makan Kapsul Herba Lelaki Malaysia [Kopi & Masa]',
+    metaDescription: '✓ Panduan pantang larang makan kapsul Tongkat Ali, Horsemen & Hammer of Thor di Malaysia: jarak kopi O, air kelapa, air tebu & waktu makan paling berkesan.',
+    kicker: 'ONYX-STD · PANDUAN PROTOKOL 24 · SAINS PEMAKANAN, JARAK KOPI & PENYERAPAN KAPSUL HERBA MALAYSIA',
+    headlineHtml: 'Pantang Larang Kapsul Herba Lelaki: <span class="foil-champagne-text">Kopi O, Air Kelapa &amp; Masa Makan.</span>',
+    leadSummary: 'Panduan berasaskan sains pemakanan untuk menjawab mitos pantang larang suplemen lelaki di Malaysia—menerangkan jarak masa tepat bagi kopi O kaw, teh tarik, air kelapa muda, air tebu, dan minuman berais supaya penyerapan herba berada pada tahap maksimum.',
+    telemetry: [
+      { label: '01 · JARAK KOPI/TEH', val: 'Minimum 60 Minit', sub: 'Elak tanin mengikat Zink & alkaloid herba' },
+      { label: '02 · SUHU AIR', val: 'Suam / Suhu Bilik', sub: '300ml air kosong melarutkan kapsul HPMC pantas' },
+      { label: '03 · AIR KELAPA', val: 'Jarak 2 Jam', sub: 'Elektrolit baik, cuma elak minum serentak kapsul' },
+      { label: '04 · HIDANGAN', val: 'Protein & Lemak Sihat', sub: 'Tingkatkan serapan saponin Tribulus & Ginseng' },
+    ],
+    pinnedSummaryTitle: 'Ringkasan Pantang Larang Sebenar: Tidak Perlu Berhenti Kopi—Hanya Jarakkan Masa Dengan Bijak',
+    pinnedSummaryCopy: 'Anda tidak perlu meninggalkan kopi O atau teh tarik kegemaran selama-lamanya. Cukup sekadar menjarakkan 60 minit daripada minuman berkafein, menjarakkan 2 jam daripada air kelapa muda atau air tebu, dan menelan kapsul bersama 300ml air suam atau suhu bilik.',
+    chapters: [
+      {
+        code: 'BAB 01 · KOPI O KAW, TEH TARIK & PENGIKATAN TANIN TERHADAP MINERAL',
+        title: 'Mengapa Menelan Kapsul Herba Bersama Kopi Mengurangkan Keberkesanan',
+        body: 'Budaya minum pagi rakyat Malaysia tidak terpisah daripada kopi O kaw dan teh tarik. Dari sudut biokimia pemakanan, sebatian tanin dan asid klorogenik di dalam kopi serta teh pekat mudah mengikat mineral penting seperti Zink Bisglycinate dan melambatkan serapan alkaloid Tongkat Ali di dinding usus. Penyelesaiannya sangat mudah: nikmati kopi atau teh anda seperti biasa, kemudian tunggu sekurang-kurangnya 60 minit sebelum menelan kapsul Horsemen, Hammer of Thor, atau Grow XL bersama 300ml air kosong.',
+      },
+      {
+        code: 'BAB 02 · AIR KELAPA MUDA & AIR TEBU: FAKTA DIURETIK BERBANDING MITOS',
+        title: 'Benarkah Air Kelapa Memusnahkan Kesan Kapsul Herba Secara Kekal?',
+        body: 'Air kelapa muda tidak merosakkan molekul herba secara kekal di dalam badan, namun kandungan kalium semula jadinya yang tinggi bersifat diuretik ringan yang mempercepatkan pembuangan air kecil sekiranya diminum serentak dengan kapsul. Begitu juga air tebu bergula tinggi yang mencetuskan lonjakan insulin mendadak dan rasa mengantuk. Jarakkan pengambilan air kelapa atau air tebu selama 2 jam daripada jadual kapsul anda.',
+      },
+      {
+        code: 'BAB 03 · AIR AIS BERBANDING AIR SUAM & PADANAN WAKTU MAKAN',
+        title: 'Menyesuaikan Pengambilan Antara Herba Adaptogenik Dan Asid Amino Nitrik Oksida',
+        body: 'Menelan sarung kapsul vegetarian HPMC bersama minuman berais terlalu sejuk boleh memperlahankan pergerakan gastrik. Gunakan 300ml air suhu bilik atau suam supaya kapsul terbuka lancar dalam masa 12 hingga 18 minit. Padankan waktu makan mengikut produk: Horsemen, Hammer of Thor, dan Grow XL paling sesuai 30 hingga 45 minit selepas makan berlauk, manakala Magnum Pump XR lebih pantas diserap ketika perut ringan 45 minit sebelum latihan gim.',
+      },
+      {
+        code: 'BAB 04 · MAKANAN BERGORENG LEWAT MALAM & KUALITI TIDUR PEMULIHAN',
+        title: 'Tiga Tabiat Harian Yang Menggandakan Hasil Botol RM 159 Anda',
+        body: 'Makan berat di kedai mamak pada jam 1 pagi serta tidur kurang daripada 6 jam merendahkan pemulihan hormon malam jauh lebih teruk berbanding kesilapan minuman kecil waktu siang. Selesaikan makan malam sebelum jam 9 malam, minum 2.5 hingga 3.0 liter air sehari, dan hubungi meja khidmat pelanggan Kuala Lumpur di +60 14-298 5919 untuk jadual suplemen tersuai.',
+      },
+    ],
+    protocolLedgerRows: [
+      { code: 'PTG-BM-01 · KOPI', title: 'Jarakkan 60 Minit Daripada Kopi O & Teh Tarik', body: 'Melindungi mineral Zink dan ekstrak herba daripada ikatan tanin.', meta: 'Jarak 60 Minit' },
+      { code: 'PTG-BM-02 · AIR SUAM', title: 'Telan Dengan 300ml Air Suam Atau Suhu Bilik', body: 'Melarutkan sarung kapsul tumbuhan HPMC dalam 12–18 minit.', meta: '300ml Air Kosong' },
+      { code: 'PTG-BM-03 · KELAPA', title: 'Jarakkan Air Kelapa Muda & Air Tebu 2 Jam', body: 'Mengelakkan kesan diuretik pantas dan rasa letih lonjakan gula.', meta: 'Jarak 2 Jam' },
+      { code: 'PTG-BM-04 · PADANAN', title: 'Selepas Makan Untuk Herba · Perut Ringan Untuk NO', body: 'Ikut sifat formula Horsemen/Hammer/Grow XL vs Magnum Pump XR.', meta: 'Ikut Formula' },
+      { code: 'PTG-BM-05 · TIDUR', title: 'Elak Makan Berat Lewat Malam Selepas 9:30 Malam', body: 'Memaksimumkan pemulihan hormon semula jadi ketika tidur lena.', meta: '7 Jam Tidur' },
+      { code: 'PTG-BM-06 · NASIHAT', title: 'Konsultasi Jadual Percuma Di WhatsApp +60 14-298 5919', body: 'Panduan mesra untuk pekerja syif malam dan bulan puasa.', meta: 'Khidmat KL' },
+    ],
+    faqs: [
+      { q: 'Bolehkah saya minum kopi O atau teh tarik ketika mengamalkan Horsemen atau Hammer of Thor?', a: 'Boleh. Anda tidak perlu berhenti kopi—hanya jarakkan sekurang-kurangnya 60 minit sebelum atau selepas menelan kapsul supaya tanin tidak mengganggu penyerapan.' },
+      { q: 'Adakah minum air kelapa muda menghilangkan kesan kapsul herba lelaki?', a: 'Air kelapa tidak memusnahkan kitaran herba secara kekal, tetapi kesan diuretiknya mempercepatkan penyingkiran cecair. Jarakkan 2 jam daripada waktu makan kapsul.' },
+      { q: 'Lebih elok telan kapsul dengan air sejuk berais atau air suam?', a: 'Gunakan 300ml air kosong suhu bilik atau air suam supaya kapsul tumbuhan HPMC larut dengan pantas dan selesa di perut.' },
+      { q: 'Adakah semua empat formula Onyxmen perlu diambil selepas makan?', a: 'Horsemen, Hammer of Thor, dan Grow XL paling baik diambil 30–45 minit selepas makan berlauk, manakala Magnum Pump XR (asid amino Nitrik Oksida) lebih berkesan 45 minit sebelum senaman ketika perut ringan.' },
+    ],
+  },
+  {
+    microStep: 'ONYX-STD',
+    guideNumber: 25,
+    guideCode: 'PANDUAN-BM-25',
+    id: 'magnum-pump-xr-review-nitric-oxide-gym-malaysia',
+    slug: 'review-magnum-pump-xr-malaysia-suplemen-gym-nitrik-oksida',
+    canonicalMsPath: '/ms/panduan/review-magnum-pump-xr-malaysia-suplemen-gym-nitrik-oksida/',
+    canonicalEnPath: '/guides/magnum-pump-xr-review-nitric-oxide-gym-malaysia/',
+    msOutputPaths: [
+      'ms/guides/magnum-pump-xr-review-nitric-oxide-gym-malaysia/index.html',
+      'ms/panduan/review-magnum-pump-xr-malaysia-suplemen-gym-nitrik-oksida/index.html',
+    ],
+    defaultProduct: 'magnum-pump-xr',
+    heroVisualWebp: '/assets/products/magnum-pump-xr-stage.webp',
+    heroVisualPng: '/assets/products/magnum-pump-xr-stage.png',
+    watermarkText: 'REVIEW MAGNUM 25',
+    readingTimeMinutes: 11,
+    publishedDate: '2026-11-24',
+    updatedDate: '2026-11-24',
+    seoTitle: 'Review Magnum Pump XR Malaysia 2026 [Nitrik Oksida & Stamina]',
+    metaDescription: '✓ Review lengkap Magnum Pump XR Malaysia 2026 (30 Kapsul Hitam): formula L-Arginine & L-Citrulline Nitrik Oksida untuk gim & tenaga harian. RM159 COD Rahsia.',
+    kicker: 'ONYX-STD · PANDUAN PROTOKOL 25 · ULASAN SUPLEMEN NITRIK OKSIDA TANPA KAFEIN UNTUK GIM & STAMINA',
+    headlineHtml: 'Review Magnum Pump XR Malaysia 2026: <span class="foil-champagne-text">Nitrik Oksida, Gim &amp; Aliran Darah.</span>',
+    leadSummary: 'Ulasan terperinci Magnum Pump XR Pro Series (30 Kapsul Hitam x 600mg, SKU ONYX-MP-30) untuk penggiat gimnasium, pemain futsal, dan lelaki aktif Malaysia yang mahukan sokongan Nitrik Oksida tanpa 300mg kafein yang merosakkan tidur malam.',
+    telemetry: [
+      { label: '01 · FORMAT KAPSUL', val: '30 Kapsul Hitam x 600mg', sub: 'Matriks pelepasan lanjutan asid amino & halia hitam' },
+      { label: '02 · LALUAN UTAMA', val: 'Nitrik Oksida (NO)', sub: 'Sokongan aliran darah L-Arginine + L-Citrulline' },
+      { label: '03 · TAHAP KAFEIN', val: '0mg Stimulan', sub: 'Selamat untuk sesi gim 8:00 – 10:00 malam Malaysia' },
+      { label: '04 · HARGA COD', val: 'RM 159 / RM 286 / RM 405', sub: 'Penghantaran rahsia ke seluruh 16 negeri Malaysia' },
+    ],
+    pinnedSummaryTitle: 'Ringkasan Ulasan: Mengapa Magnum Pump XR Ideal Untuk Latihan Malam Dan Aliran Darah Konsisten',
+    pinnedSummaryCopy: 'Dengan gabungan L-Arginine HCl, L-Citrulline Malate, Halia Hitam Thai (Kaempferia parviflora), dan Bioperine tanpa sebarang kafein sintetik, Magnum Pump XR menyokong pam otot gim dan stamina malam tanpa menyebabkan insomnia atau degupan jantung laju.',
+    chapters: [
+      {
+        code: 'BAB 01 · PENYELESAIAN INSOMNIA GIM MALAM TANPA SERBUK KAFEIN TINGGI',
+        title: 'Mengapa Formula Nitrik Oksida 0mg Kafein Lebih Sesuai Di Malaysia',
+        body: 'Ramai lelaki bekerja di Kuala Lumpur, Shah Alam, Pulau Pinang, dan Johor Bahru hanya sempat ke gimnasium, gelanggang badminton, atau padang futsal antara jam 7:30 malam hingga 10:00 malam. Minum serbuk pra-senaman biasa yang mengandungi 300mg kafein pada waktu malam akan mengganggu tidur lena sehingga jam 3 pagi dan membantutkan pemulihan otot. Magnum Pump XR (30 Kapsul Hitam x 600mg) menggunakan laluan Nitrik Oksida 0mg kafein supaya aliran darah meningkat secara bersih tanpa rasa gelisah.',
+      },
+      {
+        code: 'BAB 02 · SINERGI L-ARGININE + L-CITRULLINE MALATE & HALIA HITAM',
+        title: 'Bagaimana Gabungan Berganda Ini Mengekalkan Aliran Darah Lebih Lama',
+        body: 'L-Arginine tunggal cepat diuraikan di hati, tetapi apabila digabungkan bersama L-Citrulline Malate dan ekstrak Halia Hitam (Kaempferia parviflora) serta Bioperine, penukaran kepada Nitrik Oksida berlaku secara berterusan. Hasilnya ialah penyaluran oksigen dan nutrien yang lebih stabil semasa angkatan berat serta daya tahan fizikal malam yang lebih bertenaga.',
+      },
+      {
+        code: 'BAB 03 · JADUAL PENGAMBILAN HARI LATIHAN BERBANDING HARI REHAT',
+        title: 'Memanfaatkan Kesemua 30 Kapsul Hitam Sepanjang Kitaran 1 Bulan',
+        body: 'Pada hari latihan gim, larian, atau futsal, telan 1 kapsul hitam bersama 350ml air kosong 40 hingga 45 minit sebelum memulakan pemanasan badan ketika perut ringan. Pada hari rehat, ambil 1 kapsul pada lewat petang untuk mengekalkan keanjalan salur darah dan mempercepatkan pemulihan keletihan otot.',
+      },
+      {
+        code: 'BAB 04 · MAGNUM PUMP XR VS GROW XL & TEMPAHAN RASMI RM 159 COD',
+        title: 'Memilih Fokus Aliran Darah Berbanding Adaptogen Herba Harian',
+        body: 'Pilih Magnum Pump XR jika fokus utama anda ialah pam otot gim, aliran darah vaskular, dan latihan malam bebas kafein. Pilih Grow XL jika fokus utama anda ialah sokongan stamina harian berasaskan Tongkat Ali dan Maca. Tempah stok sah terus di onyxmen.my atau WhatsApp +60 14-298 5919 pada harga RM 159 (1 Botol), RM 286 (2 Botol, -10% + Pos Percuma), atau RM 405 (3 Botol, -15%) dengan COD kotak rahsia.',
+      },
+    ],
+    protocolLedgerRows: [
+      { code: 'MPX-BM-01 · PRA-GIM', title: 'Ambil 1 Kapsul Hitam 40–45 Minit Sebelum Senaman', body: 'Menyelaraskan puncak L-Arginine & L-Citrulline tepat ketika sesi latihan.', meta: 'Matriks 600mg' },
+      { code: 'MPX-BM-02 · BEBAS', title: '0mg Kafein — Selamat Untuk Sesi Malam Selepas 8 PM', body: 'Sokongan aliran darah bersih tanpa susah tidur atau jantung berdebar.', meta: '0mg Stimulan' },
+      { code: 'MPX-BM-03 · HIDRASI', title: 'Minum 350ml Air & Elektrolit Semasa Berpeluh', body: 'Memastikan isi padu plasma mencukupi untuk pam otot optimum.', meta: 'Hidrasi Gim' },
+      { code: 'MPX-BM-04 · REHAT', title: 'Kekalkan 1 Kapsul Lewat Petang Pada Hari Rehat', body: 'Menyokong peredaran mikrovaskular dan pemulihan otot berterusan.', meta: 'Kitaran 30 Hari' },
+      { code: 'MPX-BM-05 · PAKEJ', title: 'Jimat RM 32 Dengan Pakej 60 Hari 2 Botol (RM 286)', body: 'Hanya RM 4.77 sehari termasuk COD percuma ke seluruh Malaysia.', meta: 'RM 286 · -10%' },
+      { code: 'MPX-BM-06 · RAHSIA', title: 'Bungkusan Polos OM Fulfilment Tanpa Nama Produk', body: 'Bayar tunai kepada kurier apabila kotak tiba di rumah atau pejabat.', meta: 'COD Seluruh MY' },
+    ],
+    faqs: [
+      { q: 'Adakah Magnum Pump XR mengandungi kafein atau menyebabkan susah tidur malam?', a: 'Tidak. Magnum Pump XR bebas stimulan sepenuhnya (0mg kafein), menjadikannya sesuai untuk lelaki Malaysia yang bersenam pada waktu malam tanpa mengganggu tidur.' },
+      { q: 'Berapa minit sebelum ke gim saya perlu makan Magnum Pump XR?', a: 'Telan 1 kapsul hitam bersama 350ml air kosong 40 hingga 45 minit sebelum memulakan latihan gim, futsal, atau aktiviti fizikal.' },
+      { q: 'Apakah beza utama Magnum Pump XR berbanding Grow XL atau Horsemen?', a: 'Magnum Pump XR memberi tumpuan khusus kepada aliran darah Nitrik Oksida (L-Arginine, L-Citrulline & Halia Hitam), manakala Grow XL dan Horsemen menumpukan pada herba Tongkat Ali dan Maca.' },
+      { q: 'Di manakah saya boleh beli Magnum Pump XR Original Malaysia secara COD?', a: 'Tempah terus di onyxmen.my atau WhatsApp +60 14-298 5919 pada harga RM 159 (1 botol), RM 286 (2 botol, -10% Pos Percuma), atau RM 405 (3 botol, -15%) dalam bungkusan rahsia.' },
+    ],
+  }
+);
+
 function renderFourFormulationsMatrixSectionBM(defaultProduct = 'horsemen') {
   return `
   <!-- ==========================================================================
@@ -3822,9 +4106,7 @@ export function renderMasterGuidesIndexPageBM() {
             <span>BACA PANDUAN PENUH (${esc(g.canonicalMsPath)})</span>
             <span aria-hidden="true">→</span>
           </a>
-          <a href="/ms/guides/${esc(g.id)}/" class="cta-hairline-secondary" style="padding:0.65rem 1.1rem;font-size:0.74rem;">
-            <span>Pautan /ms/guides/${esc(g.id)}/ →</span>
-          </a>
+
         </div>
       </article>`;
   }).join('\n');
