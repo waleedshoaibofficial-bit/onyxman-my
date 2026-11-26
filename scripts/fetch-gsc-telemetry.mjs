@@ -98,6 +98,12 @@ const INSPECT_URLS = [
   'https://www.onyxmen.my/ms/panduan/pantang-larang-makan-kapsul-herba-lelaki-kopi-air-kelapa-malaysia/',
   'https://www.onyxmen.my/guides/magnum-pump-xr-review-nitric-oxide-gym-malaysia/',
   'https://www.onyxmen.my/ms/panduan/review-magnum-pump-xr-malaysia-suplemen-gym-nitrik-oksida/',
+  'https://www.onyxmen.my/guides/herbal-vitality-capsules-vs-energy-coffee-kopi-kuat-malaysia/',
+  'https://www.onyxmen.my/ms/panduan/kapsul-herba-lelaki-vs-kopi-kuat-tenaga-malaysia/',
+  'https://www.onyxmen.my/guides/mens-vitality-stamina-supplement-guide-over-40-50-malaysia/',
+  'https://www.onyxmen.my/ms/panduan/panduan-suplemen-tenaga-lelaki-umur-40-dan-50-malaysia/',
+  'https://www.onyxmen.my/guides/why-herbal-vitality-supplements-feel-slow-5-mistakes-malaysia/',
+  'https://www.onyxmen.my/ms/panduan/kenapa-suplemen-herba-lambat-berkesan-5-kesilapan-lelaki-malaysia/',
 ];
 
 function base64UrlEncode(input) {

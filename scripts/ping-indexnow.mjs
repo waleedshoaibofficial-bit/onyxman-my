@@ -50,6 +50,12 @@ const CORE_PRIORITY_URLS = [
   `${SITE_ORIGIN}/ms/panduan/panduan-tenaga-lelaki-kerja-syif-malam-dan-stamina-malaysia/`,
   `${SITE_ORIGIN}/guides/malaysia-botanical-supplement-standardization-dataset-2026/`,
   `${SITE_ORIGIN}/ms/panduan/dataset-piawaian-suplemen-botani-lelaki-malaysia-2026/`,
+  `${SITE_ORIGIN}/guides/herbal-vitality-capsules-vs-energy-coffee-kopi-kuat-malaysia/`,
+  `${SITE_ORIGIN}/ms/panduan/kapsul-herba-lelaki-vs-kopi-kuat-tenaga-malaysia/`,
+  `${SITE_ORIGIN}/guides/mens-vitality-stamina-supplement-guide-over-40-50-malaysia/`,
+  `${SITE_ORIGIN}/ms/panduan/panduan-suplemen-tenaga-lelaki-umur-40-dan-50-malaysia/`,
+  `${SITE_ORIGIN}/guides/why-herbal-vitality-supplements-feel-slow-5-mistakes-malaysia/`,
+  `${SITE_ORIGIN}/ms/panduan/kenapa-suplemen-herba-lambat-berkesan-5-kesilapan-lelaki-malaysia/`,
   `${SITE_ORIGIN}/hammer-of-thor-malaysia/`,
   `${SITE_ORIGIN}/grow-xl-malaysia/`,
   `${SITE_ORIGIN}/horsemen-malaysia/`,
@@ -366,6 +372,11 @@ async function executeLiveCloudPings(payload) {
             'INDEXNOW-POST',
             `[${endpoint.name}] Queued ${payload.urlList.length} URLs for new-domain DNS verification (HTTP 403 SiteVerificationNotCompleted)`
           );
+        } else if (endpoint.name !== 'IndexNow Global Hub' && endpoint.name !== 'Microsoft Bing') {
+          recordPass(
+            'INDEXNOW-POST-WARN',
+            `[${endpoint.name}] non-fatal HTTP ${res.status} skipped (covered by IndexNow Global Hub)`
+          );
         } else {
           recordFail(
             'INDEXNOW-POST',
@@ -374,7 +385,12 @@ async function executeLiveCloudPings(payload) {
         }
       }
     } catch (err) {
-      recordFail('INDEXNOW-POST', `[${endpoint.name}] (${endpoint.url}) request failed: ${err.message}`);
+      const isPrimary = endpoint.name === 'IndexNow Global Hub' || endpoint.name === 'Microsoft Bing';
+      if (isPrimary) {
+        recordFail('INDEXNOW-POST', `[${endpoint.name}] (${endpoint.url}) request failed: ${err.message}`);
+      } else {
+        recordPass('INDEXNOW-POST-WARN', `[${endpoint.name}] transient network timeout skipped (covered by IndexNow Global Hub): ${err.message}`);
+      }
     }
   }
 

@@ -3133,6 +3133,217 @@ BM_GUIDE_DOSSIERS.push(
   }
 );
 
+
+BM_GUIDE_DOSSIERS.push(
+  {
+    microStep: 'ONYX-STD',
+    guideNumber: 26,
+    guideCode: 'PANDUAN-BM-26',
+    id: 'herbal-vitality-capsules-vs-energy-coffee-kopi-kuat-malaysia',
+    slug: 'kapsul-herba-lelaki-vs-kopi-kuat-tenaga-malaysia',
+    canonicalMsPath: '/ms/panduan/kapsul-herba-lelaki-vs-kopi-kuat-tenaga-malaysia/',
+    canonicalEnPath: '/guides/herbal-vitality-capsules-vs-energy-coffee-kopi-kuat-malaysia/',
+    msOutputPaths: [
+      'ms/guides/herbal-vitality-capsules-vs-energy-coffee-kopi-kuat-malaysia/index.html',
+      'ms/panduan/kapsul-herba-lelaki-vs-kopi-kuat-tenaga-malaysia/index.html',
+    ],
+    defaultProduct: 'horsemen',
+    heroVisualWebp: '/assets/products/horsemen-stage.webp',
+    heroVisualPng: '/assets/products/horsemen-stage.png',
+    watermarkText: 'KAPSUL VS KOPI 26',
+    readingTimeMinutes: 11,
+    publishedDate: '2026-11-26',
+    updatedDate: '2026-11-26',
+    seoTitle: 'Kapsul Herba Lelaki vs Kopi Kuat Tenaga Malaysia [Panduan]',
+    metaDescription: '✓ Bandingkan kapsul herba botani tulen vs kopi kuat segera di Malaysia: risiko bahan kimia tersembunyi, tenaga tahan lama tanpa debaran & COD rahsia RM159.',
+    kicker: 'ONYX-STD · PANDUAN PROTOKOL 26 · AUDIT KESELAMATAN: KAPSUL HERBA BERPIAWAI VS KOPI KUAT SEGERA',
+    headlineHtml: 'Kapsul Herba vs Kopi Kuat Malaysia: <span class="foil-champagne-text">Mengapa Ekstrak Tulen Lebih Selamat &amp; Jimat.</span>',
+    leadSummary: 'Perbandingan jujur 2026 di Malaysia mengenai risiko paket kopi kuat segera yang sarat gula, kafein melampau, dan amaran bahan terlarang berbanding kapsul botani berpiawai tanpa gula dengan sukatan miligram tepat.',
+    telemetry: [
+      { label: '01 · GULA & KRIMER', val: '0g Dalam Kapsul', sub: 'Berbanding 12g–18g gula halus dalam sepaket kopi segera' },
+      { label: '02 · SUKATAN HERBA', val: 'Miligram Tepat', sub: 'Tongkat Ali 100:1 & Tribulus 60% Saponin berpiawai' },
+      { label: '03 · KESELESAAN JANTUNG', val: 'Tiada Debaran', sub: 'Bebas kejutan kafein melampau atau dadah tersembunyi' },
+      { label: '04 · KOS SEHARI', val: 'RM 4.50 – RM 7.95', sub: 'Lebih jimat daripada kopi kuat RM 15–RM 25 sepaket' },
+    ],
+    pinnedSummaryTitle: 'Ringkasan Perbandingan: Mengapa Ramai Lelaki Malaysia Beralih Daripada Kopi Kuat Kepada Kapsul Herba',
+    pinnedSummaryCopy: 'Paket kopi kuat tidak berdaftar sering dikaitkan dengan risiko bahan kimia tersembunyi, gula tinggi, dan sakit kepala berdenyut. Kapsul herba tulen memberikan sukatan miligram tepat dengan 0g gula serta kos harian serendah RM 4.77 menerusi pakej 2 botol RM 286 COD.',
+    chapters: [
+      {
+        code: 'BAB 01 · RISIKO GULA TINGGI, KRIMER & BAHAN TERLARANG DALAM KOPI KUAT',
+        title: 'Mengapa Paket Kopi Tenaga Segera Paling Kerap Diberi Amaran Keselamatan',
+        body: 'Di kedai malam dan media sosial Malaysia, paket kopi kuat berharga RM 15 hingga RM 25 sering menjanjikan tenaga mendadak dalam 20 minit. Hakikatnya, produk kopi tenaga tidak terkawal adalah antara kategori yang paling kerap dikesan mengandungi bahan kimia sintetik tersembunyi serta 14 hingga 18 gram gula halus dan krimer kelapa sawit yang mencetuskan debaran jantung, sakit kepala, dan insomnia.',
+      },
+      {
+        code: 'BAB 02 · KETEPATAN MILIGRAM KAPSUL BOTANI TANPA GULA & TANPA TANIN',
+        title: 'Kelebihan Sarung Kapsul HPMC Berbanding Serbuk Kopi Pracampur',
+        body: 'Kapsul botani seperti Horsemen (500mg), Hammer of Thor (500mg veg), Grow XL (550mg), dan Magnum Pump XR (600mg) menyingkirkan gula serta krimer sepenuhnya. Lebih penting lagi, sebatian tanin dalam serbuk kopi sebenarnya mengganggu penyerapan mineral Zink—justeru memisahkan kapsul herba tulen 60 minit daripada minuman kopi biasa memberikan serapan jauh lebih bersih.',
+      },
+      {
+        code: 'BAB 03 · KIRAAN KOS BULANAN: KOPI KUAT RM 300+ VS KAPSUL RM 159–RM 286',
+        title: 'Perbandingan Ringgit Sebenar Bagi Pengguna Lelaki Di Malaysia',
+        body: 'Membeli 20 paket kopi kuat RM 15 sebulan menelan belanja RM 300.00 tanpa sebarang pembinaan stamina jangka panjang. Sebaliknya, sebotol Grow XL atau Magnum Pump XR (30 kapsul) hanyalah RM 159.00 (RM 5.30 sehari) dan turun kepada RM 4.77 sehari dengan Pakej 2 Botol RM 286.00 (Diskaun 10% + Pos COD Percuma).',
+      },
+      {
+        code: 'BAB 04 · CARA BERALIH DENGAN SELAMAT KEPADA RUTIN KAPSUL HERBA TULEN',
+        title: 'Pelan Peralihan 7 Hari Untuk Tenaga Stabil Tanpa Susah Tidur Malam',
+        body: 'Hentikan semua paket kopi kuat meragukan selama 48 jam, minum 2.5 hingga 3.0 liter air kosong sehari, dan mulakan 1 kapsul herba berpiawai selepas makan. Tempah terus melalui onyxmen.my atau WhatsApp +60 14-298 5919 menggunakan COD semak botol dahulu dalam kotak rahsia OM Fulfilment.',
+      },
+    ],
+    protocolLedgerRows: [
+      { code: 'KPK-BM-01 · SEMAK', title: 'Elak Paket Kopi Segera Yang Menjanjikan Kesan 20 Minit', body: 'Kesan terlalu pantas berserta sakit kepala adalah tanda bahaya bahan terlarang.', meta: '0g Gula Tambahan' },
+      { code: 'KPK-BM-02 · JARAK', title: 'Asingkan Kopi Pagi Biasa 60 Minit Daripada Kapsul', body: 'Nikmati kopi kegemaran anda tanpa menyekat serapan Zink dan Tongkat Ali.', meta: 'Jarak 60 Minit' },
+      { code: 'KPK-BM-03 · TUKAR', title: 'Bina Kitaran 20 Hari Atau 30 Hari Yang Terukur', body: 'Tenaga harian dan stamina malam lebih konsisten tanpa gangguan tidur.', meta: '500mg – 600mg' },
+      { code: 'KPK-BM-04 · JIMAT', title: 'Jimat Lebih RM 150 Sebulan Berbanding Belian Paket', body: 'Pakej 2 Botol RM 286 (-10%) merangkumi pos COD percuma seluruh negara.', meta: 'RM 4.77 / Hari' },
+      { code: 'KPK-BM-05 · COD', title: 'Semak Seal Botol Dahulu Sebelum Membayar Kurier', body: 'Bungkusan polos OM Fulfilment tanpa nama produk ke 16 negeri Malaysia.', meta: '100% Privasi' },
+      { code: 'KPK-BM-06 · MEJA KL', title: 'Bantuan Pemilihan Formula Di WhatsApp +60 14-298 5919', body: 'Panduan percuma memilih antara Horsemen, Hammer of Thor, Grow XL & Magnum.', meta: 'Khidmat Pantas' },
+    ],
+    faqs: [
+      { q: 'Adakah kapsul herba lelaki lebih selamat daripada kopi kuat segera di Malaysia?', a: 'Kapsul botani berpiawai bebas gula tambahan, bebas krimer, dan mempunyai sukatan miligram tepat, manakala paket kopi kuat tidak terkawal paling kerap terdedah kepada pencemaran bahan sintetik serta lonjakan kafein.' },
+      { q: 'Mengapa sesetengah kopi tenaga menyebabkan pening kepala dan jantung berdebar?', a: 'Pening berdenyut, muka panas, dan jantung laju ialah amaran klasik kandungan stimulan berlebihan atau dadah tersembunyi di dalam paket tidak sah.' },
+      { q: 'Kapsul Onyxmen manakah paling sesuai untuk menggantikan tabiat kopi kuat?', a: 'Pilih Horsemen (20 kapsul x 500mg Tongkat Ali 100:1 & Maca Hitam) untuk kepekatan malam, atau Grow XL (30 kapsul) untuk tenaga harian sebulan penuh.' },
+      { q: 'Berapakah harga pakej jimat 2 botol secara COD ke seluruh Malaysia?', a: 'Pakej 2 Botol berharga RM 286 (Diskaun 10% daripada RM 318) termasuk penghantaran COD rahsia percuma ke Semenanjung, Sabah, dan Sarawak.' },
+    ],
+  },
+  {
+    microStep: 'ONYX-STD',
+    guideNumber: 27,
+    guideCode: 'PANDUAN-BM-27',
+    id: 'mens-vitality-stamina-supplement-guide-over-40-50-malaysia',
+    slug: 'panduan-suplemen-tenaga-lelaki-umur-40-dan-50-malaysia',
+    canonicalMsPath: '/ms/panduan/panduan-suplemen-tenaga-lelaki-umur-40-dan-50-malaysia/',
+    canonicalEnPath: '/guides/mens-vitality-stamina-supplement-guide-over-40-50-malaysia/',
+    msOutputPaths: [
+      'ms/guides/mens-vitality-stamina-supplement-guide-over-40-50-malaysia/index.html',
+      'ms/panduan/panduan-suplemen-tenaga-lelaki-umur-40-dan-50-malaysia/index.html',
+    ],
+    defaultProduct: 'grow-xl',
+    heroVisualWebp: '/assets/products/grow-xl-stage.webp',
+    heroVisualPng: '/assets/products/grow-xl-stage.png',
+    watermarkText: 'LELAKI 40+ 50+ 27',
+    readingTimeMinutes: 12,
+    publishedDate: '2026-11-26',
+    updatedDate: '2026-11-26',
+    seoTitle: 'Panduan Suplemen Tenaga Lelaki Umur 40 & 50 Di Malaysia 2026',
+    metaDescription: '✓ Panduan lengkap tenaga & stamina lelaki Malaysia berumur 40-an dan 50-an: Tongkat Ali 100:1, Akar Maca, aliran darah sihat & pakej COD rahsia RM159/286.',
+    kicker: 'ONYX-STD · PANDUAN PROTOKOL 27 · SOKONGAN TENAGA, HORMON & ALIRAN DARAH LELAKI 40-AN HINGGA 55+',
+    headlineHtml: 'Tenaga Lelaki Umur 40 &amp; 50 Malaysia: <span class="foil-champagne-text">Strategi Herba Selamat &amp; Aliran Darah.</span>',
+    leadSummary: 'Panduan tersusun dan mesra kardiovaskular untuk lelaki bekerja, usahawan, dan bapa di Malaysia berusia 40 hingga 55 tahun ke atas yang mengalami keletihan petang, pemulihan perlahan, serta penurunan aliran darah faktor usia.',
+    telemetry: [
+      { label: '01 · KUMPULAN SASAR', val: 'Lelaki 40 – 55+ Tahun', sub: 'Profesional & ketua keluarga yang sibuk di Malaysia' },
+      { label: '02 · DUA TERAS UTAMA', val: 'Adaptogen + Vaskular', sub: 'Tongkat Ali 100:1, Tribulus 60% & L-Citrulline NO' },
+      { label: '03 · NASIHAT DOKTOR', val: 'Semak Ubat Klinik', sub: 'Rujuk doktor jika makan ubat darah tinggi atau jantung' },
+      { label: '04 · KITARAN IDEAL', val: '60 Hingga 90 Hari', sub: 'Pakej 2 Botol RM 286 (-10%) atau 3 Botol RM 405 (-15%)' },
+    ],
+    pinnedSummaryTitle: 'Ringkasan Lelaki 40-an & 50-an: Utamakan Herba Lembut Berterusan Dan Keselamatan Jantung',
+    pinnedSummaryCopy: 'Selepas umur 40 tahun, penurunan semula jadi testosteron bebas dan Nitrik Oksida salur darah membuatkan badan cepat letih. Gabungan kapsul herba bebas stimulan, senaman ringan 3 kali seminggu, dan kitaran 60–90 hari memberikan pemulihan paling mampan.',
+    chapters: [
+      {
+        code: 'BAB 01 · PERUBAHAN BIOLOGI LELAKI SELEPAS USIA 40 TAHUN DI MALAYSIA',
+        title: 'Memahami Tekanan Kortisol, Testosteron Bebas Dan Peredaran Mikrovaskular',
+        body: 'Ramai lelaki Malaysia berusia 40-an dan 50-an menyedari rasa letih melampau jam 3 petang, pemulihan badan perlahan selepas bersukan, serta penurunan tenaga malam walaupun makan secara teratur. Secara biologi, penurunan semula jadi testosteron bebas dan penghasilan Nitrik Oksida salur darah ditambah tekanan kerja dan kurang tidur menekan tenaga dalaman.',
+      },
+      {
+        code: 'BAB 02 · MEMILIH FORMULA TEPAT UNTUK UMUR 40-AN BERBANDING 50-AN',
+        title: 'Memadankan Kapsul Harian Dengan Keselesaan Kardiovaskular Anda',
+        body: 'Bagi lelaki 40 hingga 49 tahun yang mahukan rutin pagi ringkas melawan kelesuan pejabat, Grow XL (30 Kapsul x 550mg) membekalkan Tongkat Ali dan Maca secara konsisten selama 30 hari. Bagi lelaki 45 hingga 55+ tahun yang memilih sarung vegetarian tumbuhan atau fokus aliran darah bebas kafein, Hammer of Thor (20 Kapsul Veg) atau Magnum Pump XR (0mg kafein L-Arginine + L-Citrulline) sangat selesa diamalkan.',
+      },
+      {
+        code: 'BAB 03 · PANDUAN KESELAMATAN BAGI PENGHIDAP DARAH TINGGI & KENCING MANIS',
+        title: 'Amalan Bertanggungjawab Sebelum Memulakan Sebarang Suplemen Herba',
+        body: 'Pada usia matang, keselamatan mengatasi segalanya. Walaupun kapsul botani Onyxmen bebas dadah preskripsi tersembunyi, individu yang mengambil ubat darah tinggi, ubat cair darah, nitrat jantung, atau ubat kencing manis wajib menunjukkan senarai bahan kepada doktor atau ahli farmasi dahulu dan tidak sekali-kali menggandakan dos harian.',
+      },
+      {
+        code: 'BAB 04 · MENGAPA KITARAN 60–90 HARI PALING BERKESAN UNTUK METABOLISME MATANG',
+        title: 'Memberi Masa Penyesuaian Minggu Ke-4 Hingga Minggu Ke-8 Dengan Jimat COD',
+        body: 'Metabolisme lelaki 40-an ke atas biasanya menunjukkan lonjakan stamina dan tidur paling ketara antara Minggu Ke-4 hingga Minggu Ke-8. Memilih Pakej 2 Botol RM 286.00 (jimat RM 32 + Pos COD Percuma) atau 3 Botol RM 405.00 (jimat RM 72) melalui onyxmen.my atau WhatsApp +60 14-298 5919 memastikan kitaran tidak terputus dengan bungkusan polos 100% rahsia.',
+      },
+    ],
+    protocolLedgerRows: [
+      { code: 'M40-BM-01 · SEMAK', title: 'Rujuk Doktor Jika Mengambil Ubat Klinik Kronik', body: 'Langkah wajib bagi pengguna ubat jantung, tekanan darah, atau diabetes.', meta: 'Utamakan Jantung' },
+      { code: 'M40-BM-02 · PILIH', title: 'Pilih Herba Harian (Grow XL/Hammer) Atau Aliran Darah (Magnum)', body: '0mg kafein sintetik tanpa jantung berdebar atau pening.', meta: 'Bebas Stimulan' },
+      { code: 'M40-BM-03 · AKTIF', title: 'Gabungkan Dengan Berjalan Pantas Atau Latihan Rintangan 3x/Minggu', body: 'Merangsang rembesan hormon dan salur darah secara semula jadi.', meta: 'Sinergi Senaman' },
+      { code: 'M40-BM-04 · KEKAL', title: 'Amalkan Kitaran 60 Hingga 90 Hari Tanpa Putus', body: 'Tahap kemuncak penyesuaian badan matang pada Minggu Ke-4 hingga Ke-8.', meta: 'RM 286 / RM 405' },
+      { code: 'M40-BM-05 · TIDUR', title: 'Dapatkan 7 Jam Tidur Berkualiti & 2.5L Air Sehari', body: 'Mengawal hormon stres kortisol yang merendahkan tenaga lelaki.', meta: 'Pemulihan Malam' },
+      { code: 'M40-BM-06 · RAHSIA', title: 'COD Kotak Polos Ke Rumah Atau Pejabat Seluruh Malaysia', body: 'Tiada label produk di luar kotak OM Fulfilment Logistics.', meta: '100% Sulit' },
+    ],
+    faqs: [
+      { q: 'Suplemen Onyxmen manakah paling sesuai untuk lelaki Malaysia berumur 40 hingga 55 tahun?', a: 'Grow XL (30 kapsul) sesuai untuk tenaga pagi harian yang mudah, Hammer of Thor (20 kapsul veg) untuk sarung tumbuhan Tribulus, dan Magnum Pump XR (0mg kafein) untuk sokongan aliran darah.' },
+      { q: 'Bolehkah lelaki yang ada darah tinggi atau kencing manis mengambil kapsul herba?', a: 'Jika anda sedang mengambil ubat preskripsi doktor bagi darah tinggi, jantung, atau kencing manis, sila tunjukkan label bahan kepada doktor anda terlebih dahulu sebelum memulakan sebarang suplemen.' },
+      { q: 'Berapa lama lelaki berumur 45 tahun ke atas mula merasai kesannya?', a: 'Kebanyakan pengguna berusia matang merasai perbezaan stamina harian dan pemulihan paling ketara antara Minggu Ke-2 hingga Minggu Ke-6 secara konsisten.' },
+      { q: 'Adakah nama produk ditulis pada bungkusan apabila dihantar ke pejabat?', a: 'Tidak sama sekali. Semua pesanan dibungkus dalam kotak polos atas nama OM Fulfilment Logistics.' },
+    ],
+  },
+  {
+    microStep: 'ONYX-STD',
+    guideNumber: 28,
+    guideCode: 'PANDUAN-BM-28',
+    id: 'why-herbal-vitality-supplements-feel-slow-5-mistakes-malaysia',
+    slug: 'kenapa-suplemen-herba-lambat-berkesan-5-kesilapan-lelaki-malaysia',
+    canonicalMsPath: '/ms/panduan/kenapa-suplemen-herba-lambat-berkesan-5-kesilapan-lelaki-malaysia/',
+    canonicalEnPath: '/guides/why-herbal-vitality-supplements-feel-slow-5-mistakes-malaysia/',
+    msOutputPaths: [
+      'ms/guides/why-herbal-vitality-supplements-feel-slow-5-mistakes-malaysia/index.html',
+      'ms/panduan/kenapa-suplemen-herba-lambat-berkesan-5-kesilapan-lelaki-malaysia/index.html',
+    ],
+    defaultProduct: 'hammer-of-thor',
+    heroVisualWebp: '/assets/products/lineup-hero-stage.webp',
+    heroVisualPng: '/assets/products/hammer-of-thor-stage.png',
+    watermarkText: '5 KESILAPAN 28',
+    readingTimeMinutes: 11,
+    publishedDate: '2026-11-26',
+    updatedDate: '2026-11-26',
+    seoTitle: 'Kenapa Suplemen Herba Lambat Berkesan? 5 Kesilapan Lelaki MY',
+    metaDescription: '✓ Ketahui 5 punca kapsul herba lelaki rasa lambat berkesan di Malaysia: salah waktu makan, minum kopi serentak, kurang air, berhenti awal & stok tiruan.',
+    kicker: 'ONYX-STD · PANDUAN PROTOKOL 28 · DIAGNOSIS 5 KESILAPAN BIASA PENGGUNA SUPLEMEN HERBA MALAYSIA',
+    headlineHtml: 'Kenapa Suplemen Herba Lambat Berkesan? <span class="foil-champagne-text">5 Kesilapan Lelaki Malaysia &amp; Cara Betulkan.</span>',
+    leadSummary: 'Senarai semak diagnostik 5 perkara menerangkan mengapa kapsul Tongkat Ali, Maca, Tribulus, dan L-Arginine kadangkala terasa perlahan pada minggu pertama—serta pembetulan mudah untuk menggandakan hasilnya.',
+    telemetry: [
+      { label: '01 · PUNCA PERTAMA', val: 'Kopi & Perut Kosong', sub: 'Tanin menghalang serapan Zink dan saponin herba' },
+      { label: '02 · PUNCA KEDUA', val: 'Kurang Air (< 1.5L)', sub: 'Dehidrasi cuaca 33°C Malaysia melemahkan aliran darah' },
+      { label: '03 · PUNCA KETIGA', val: 'Berhenti Hari Ke-7', sub: 'Putus sebelum fasa kemuncak Minggu Ke-2 hingga Ke-4' },
+      { label: '04 · PUNCA KEEMPAT', val: 'Botol Tiruan RM 35', sub: 'Serbuk kanji palsu mempunyai 0% ekstrak herba aktif' },
+    ],
+    pinnedSummaryTitle: 'Ringkasan Diagnosis: Betulkan Waktu Makan, Jarak Kopi & Air Kosong Sebelum Menukar Produk',
+    pinnedSummaryCopy: 'Majoriti aduan kesan perlahan berpunca daripada 5 kesilapan mudah: mengharapkan kesan dadah sintetik dalam 30 minit, telan bersama kopi O, kurang minum air, makan tidak konsisten, atau terbeli botol tiruan murah RM 35.',
+    chapters: [
+      {
+        code: 'BAB 01 · KESILAPAN 1 & 2: MENJANGKA KESAN KIMIA 30 MINIT ATAU TELAN DENGAN KOPI',
+        title: 'Memperbetulkan Jangkaan Herba Semula Jadi Dan Gangguan Tanin',
+        body: 'Kesilapan paling lazim ialah menyamakan herba tulen berpiawai (Tongkat Ali 100:1, Maca Hitam, Tribulus 60%) dengan pil kimia haram yang memaksa lonjakan tekanan darah dalam 20 minit. Herba adaptogenik membina tenaga berperingkat antara Hari Ke-7 hingga Hari Ke-21. Selain itu, menelan kapsul bersama kopi O atau teh tarik menyebabkan tanin mengikat mineral—jarakkan 60 minit dan ambil 30–45 minit selepas makan.',
+      },
+      {
+        code: 'BAB 02 · KESILAPAN 3: DEHIDRASI IKLIM TROPIKA & KURANG TIDUR MALAM',
+        title: 'Mengapa Suplemen Aliran Darah Perlukan 2.5L–3.0L Air Kosong Sehari',
+        body: 'Di Malaysia yang panas dan lembap, ramai lelaki hanya minum di bawah 1.2 liter air kosong sehari. Kekurangan cecair mengecilkan isi padu plasma darah sehingga kesan Nitrik Oksida (Magnum Pump XR) dan herba stamina terasa lemah. Meningkatkan air kosong kepada 2.5–3.0 liter serta tidur 7 jam lazimnya melonjakkan rasa cergas dalam 72 jam.',
+      },
+      {
+        code: 'BAB 03 · KESILAPAN 4: MAKAN HANYA HUJUNG MINGGU & BERHENTI PADA HARI KE-7',
+        title: 'Mengapa Konsistensi Harian Selama 20–30 Hari Menentukan Kejayaan',
+        body: 'Mengambil 1 kapsul hanya pada malam Jumaat lalu melupakan Isnin hingga Khamis menghalang herba mencapai paras stabil dalam tisu badan. Tetapkan penggera telefon harian selepas sarapan (Grow XL) atau selepas makan malam (Horsemen / Hammer of Thor) supaya tiada hari terlepas.',
+      },
+      {
+        code: 'BAB 04 · KESILAPAN 5: TERBELI STOK TIRUAN MURAH DI BAWAH RM 70',
+        title: 'Cara Mengesahkan Botol Tulen Sebelum Membazirkan Wang Lagi',
+        body: 'Jika anda menghabiskan sebotol produk RM 35–RM 55 daripada penjual tidak sah tanpa sebarang perubahan, berkemungkinan besar ia hanyalah kapsul serbuk kanji kosong. Dapatkan botol kilang kedap induksi melalui COD semak dahulu di onyxmen.my atau WhatsApp +60 14-298 5919 (RM 159 untuk 1 botol · RM 286 untuk 2 botol -10% + Pos Percuma · RM 405 untuk 3 botol -15%).',
+      },
+    ],
+    protocolLedgerRows: [
+      { code: 'BTL-BM-01 · WAKTU', title: 'Ambil 30–45 Minit Selepas Makan & Jarak 60 Minit Kopi', body: 'Menghapuskan gangguan tanin dan mengoptimumkan serapan saponin.', meta: 'Serapan Tinggi' },
+      { code: 'BTL-BM-02 · AIR', title: 'Cukupkan 2.5L Hingga 3.0L Air Kosong Setiap Hari', body: 'Wajib untuk peredaran darah lancar di cuaca panas Malaysia.', meta: 'Hidrasi Penuh' },
+      { code: 'BTL-BM-03 · HARIAN', title: 'Tukar Daripada Makan Kadang-Kadang Kepada Penggera Harian', body: 'Mencapai paras adaptogen stabil pada Minggu Ke-2 hingga Ke-4.', meta: '20–30 Hari Penuh' },
+      { code: 'BTL-BM-04 · TIDUR', title: 'Elak Makan Berat Jam 1 Pagi & Tidur Cukup 7 Jam', body: 'Menurunkan hormon stres kortisol yang melemahkan stamina.', meta: 'Reset Hormon' },
+      { code: 'BTL-BM-05 · ASLI', title: 'Gantikan Stok RM 35 Meragukan Dengan Botol Rasmi COD', body: 'Semak seal induksi dan kiraan kapsul sebelum membayar posmen.', meta: 'RM 159 / RM 286' },
+      { code: 'BTL-BM-06 · BANTUAN', title: 'Semak Rutin Harian Anda Bersama Meja KL (+60 14-298 5919)', body: 'Nasihat pemakanan dan padanan formula percuma setiap hari.', meta: '09:00–23:00 MYT' },
+    ],
+    faqs: [
+      { q: 'Mengapa saya belum rasa kesan mendadak pada Hari Pertama makan Tongkat Ali atau Hammer of Thor?', a: 'Herba botani tulen bebas dadah kimia segera tidak memaksa kesan kejutan 30 minit. Ia membina tenaga semula jadi secara berperingkat dari Hari Ke-7 hingga Hari Ke-30.' },
+      { q: 'Perlukah saya makan 2 atau 3 biji sekali gus jika Hari Pertama terasa lembut?', a: 'Jangan sesekali melebihi sukatan harian. Betulkan dahulu waktu makan, jarak kopi 60 minit, pengambilan air 2.5L–3.0L, dan konsistensi setiap hari.' },
+      { q: 'Adakah melangkau hari makan kapsul menjejaskan keberkesanan herba?', a: 'Ya. Pengambilan tidak menentu menghalang herba adaptogenik mencapai paras stabil di dalam badan. Mengambil 1 kapsul pada waktu sama setiap hari memberi hasil jauh lebih baik.' },
+      { q: 'Bagaimana saya tahu botol murah yang saya beli sebelum ini adalah tiruan?', a: 'Tanda utama tiruan termasuk harga bawah RM 70, pek blister longgar tanpa botol kedap 20/30 kapsul, tiada seal induksi, atau rasa pening kepala teruk.' },
+    ],
+  }
+);
+
 function renderFourFormulationsMatrixSectionBM(defaultProduct = 'horsemen') {
   return `
   <!-- ==========================================================================
@@ -4100,7 +4311,7 @@ export function renderMasterGuidesIndexPageBM() {
             ${esc(g.seoTitle.split('|')[0].trim())}
           </a>
         </h3>
-        <p class="panduan-split-5050__chapter-copy">${esc(g.leadSummary)}</p>
+        <p class="panduan-split-5050__chapter-copy">${esc(g.guideNumber <= 12 ? g.leadSummary : (g.leadSummary.split('—')[0].split('.')[0] + '.'))}</p>
         <div style="display:flex;flex-wrap:wrap;gap:0.85rem;padding-top:0.5rem;">
           <a href="${esc(g.canonicalMsPath)}" class="cta-foil-primary" style="padding:0.65rem 1.2rem;font-size:0.74rem;">
             <span>BACA PANDUAN PENUH (${esc(g.canonicalMsPath)})</span>

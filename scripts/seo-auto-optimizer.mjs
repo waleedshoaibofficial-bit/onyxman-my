@@ -280,6 +280,31 @@ function buildOptimalSerpMeta(route, rawTitle, rawDesc) {
       title: 'Review Magnum Pump XR Malaysia 2026 [Nitrik Oksida & Stamina]',
       desc: '✓ Review lengkap Magnum Pump XR Malaysia 2026 (30 Kapsul Hitam): formula L-Arginine & L-Citrulline Nitrik Oksida untuk gim & tenaga harian. RM159 COD Rahsia.',
     },
+    '/guides/herbal-vitality-capsules-vs-energy-coffee-kopi-kuat-malaysia/': {
+      title: 'Herbal Capsules vs Kopi Kuat Energy Coffee Malaysia [2026]',
+      desc: '✓ Herbal vitality capsules vs Kopi Kuat energy coffee in Malaysia: why unregulated sachets risk hidden chemicals vs pure standardized botanicals RM159 COD.',
+    },
+    '/ms/panduan/kapsul-herba-lelaki-vs-kopi-kuat-tenaga-malaysia/': {
+      title: 'Kapsul Herba Lelaki vs Kopi Kuat Tenaga Malaysia [Panduan]',
+      desc: '✓ Bandingkan kapsul herba botani tulen vs kopi kuat segera di Malaysia: risiko bahan kimia tersembunyi, tenaga tahan lama tanpa debaran & COD rahsia RM159.',
+    },
+    '/guides/mens-vitality-stamina-supplement-guide-over-40-50-malaysia/': {
+      title: 'Mens Stamina & Vitality Guide Over 40 & 50 in Malaysia 2026',
+      desc: '✓ Practical stamina & vitality supplement guide for Malaysian men over 40 & 50: Tongkat Ali 100:1, Maca, nitric oxide blood flow & discreet RM159 COD.',
+    },
+    '/ms/panduan/panduan-suplemen-tenaga-lelaki-umur-40-dan-50-malaysia/': {
+      title: 'Panduan Suplemen Tenaga Lelaki Umur 40 & 50 Di Malaysia 2026',
+      desc: '✓ Panduan lengkap tenaga & stamina lelaki Malaysia berumur 40-an dan 50-an: Tongkat Ali 100:1, Akar Maca, aliran darah sihat & pakej COD rahsia RM159/286.',
+    },
+    '/guides/why-herbal-vitality-supplements-feel-slow-5-mistakes-malaysia/': {
+      title: 'Why Herbal Vitality Supplements Feel Slow: 5 Mistakes MY Men',
+      desc: '✓ Why Tongkat Ali, Maca & Tribulus feel slow in Malaysia: 5 mistakes (wrong meal timing, kopi tannins, low water, stopping at Day 7 & fake RM35 bottles).',
+    },
+    '/ms/panduan/kenapa-suplemen-herba-lambat-berkesan-5-kesilapan-lelaki-malaysia/': {
+      title: 'Kenapa Suplemen Herba Lambat Berkesan? 5 Kesilapan Lelaki MY',
+      desc: '✓ Ketahui 5 punca kapsul herba lelaki rasa lambat berkesan di Malaysia: salah waktu makan, minum kopi serentak, kurang air, berhenti awal & stok tiruan.',
+    },
+
 
 
     "/compare/": {

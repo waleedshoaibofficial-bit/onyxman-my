@@ -4263,6 +4263,268 @@ GUIDE_DOSSIERS.push(
   }
 );
 
+
+GUIDE_DOSSIERS.push(
+  {
+    guideNumber: 26,
+    microStep: 'ONYX-STD',
+    guideCode: 'GUIDE-26 · CAPSULES VS KOPI KUAT MALAYSIA',
+    slug: 'herbal-vitality-capsules-vs-energy-coffee-kopi-kuat-malaysia',
+    canonicalEnPath: '/guides/herbal-vitality-capsules-vs-energy-coffee-kopi-kuat-malaysia/',
+    alternateMsPath: '/ms/panduan/kapsul-herba-lelaki-vs-kopi-kuat-tenaga-malaysia/',
+    enOutputPaths: ['guides/herbal-vitality-capsules-vs-energy-coffee-kopi-kuat-malaysia/index.html'],
+    watermark: 'CAPS VS KOPI 26',
+    primaryProductSlug: 'horsemen',
+    heroImage: '/assets/products/horsemen-stage.webp',
+    portraitImage: '/assets/products/horsemen-portrait.webp',
+    publishedDate: '2026-11-26T08:00:00+08:00',
+    updatedDate: '2026-11-26T08:00:00+08:00',
+    readingTime: '11 Min Botanical Safety & Efficacy Comparison',
+    seoTitle: 'Herbal Capsules vs Kopi Kuat Energy Coffee Malaysia [2026]',
+    metaDescription: '✓ Herbal vitality capsules vs Kopi Kuat energy coffee in Malaysia: why unregulated sachets risk hidden chemicals vs pure standardized botanicals RM159 COD.',
+    kicker: 'ONYX-STD · PROTOCOL GUIDE 26 · CLINICAL SAFETY AUDIT: STANDARDIZED CAPSULES VS. ENERGY COFFEE SACHETS',
+    headline: 'Herbal Capsules vs. Kopi Kuat in Malaysia: <span class="foil-champagne-text">Why Standardized Extracts Beat Risky Sachets.</span>',
+    taxonomyStrip: [
+      '01 · SACHET RISK: UNDECLARED SUGAR, CAFFEINE & CHEMICALS',
+      '02 · CAPSULE PRECISION: MEASURED 500MG–600MG EXTRACTS',
+      '03 · ZERO SUGAR SPIKE: SUITABLE FOR DAILY METABOLIC HEALTH',
+      '04 · OFFICIAL COD BENCHMARK: RM 159 / RM 286 NATIONWIDE',
+    ],
+    executiveSummary: 'A direct 2026 Malaysian consumer comparison examining why roadside and online energy coffee sachets (kopi kuat) frequently trigger heart palpitations, sugar crashes, and hidden-drug warnings compared to measured pure botanical capsules.',
+    telemetry: [
+      { key: '01 · SUGAR LOAD', val: '0g in Capsules', sub: 'Versus 12g–18g refined sugar & creamer per coffee sachet' },
+      { key: '02 · DOSE CONTROL', val: 'Exact Milligrams', sub: 'Standardized 100:1 Tongkat Ali & 60% Tribulus saponins' },
+      { key: '03 · HEART COMFORT', val: 'Zero Jitter Spike', sub: 'No excessive synthetic caffeine or hidden PDE5 shock' },
+      { key: '04 · DAILY COST', val: 'RM 4.50 – RM 7.95', sub: 'Often cheaper per serving than RM 15–RM 25 kopi kuat packets' },
+    ],
+    pinnedSummaryBullets: [
+      'Unregulated RM 15–RM 25 kopi kuat sachets in Malaysia are among the most frequently flagged items for hidden synthetic chemical adulterants and heavy refined sugar',
+      'Standardized capsules deliver exact botanical milligram ratios with 0g sugar, 0g non-dairy creamer, and zero harsh caffeine palpitations',
+      'Switching from sporadic energy coffee sachets to a structured 20-day or 30-day herbal capsule reserve supports steady vitality without midnight insomnia',
+      'Every Onyxmen Malaysia bottle ships discreetly via inspect-first Cash On Delivery at RM 159 (1 bottle) or RM 286 (2 bottles, -10%)',
+    ],
+    chapters: [
+      {
+        kicker: 'CHAPTER 01 · WHY KOPI KUAT SACHETS DOMINATE HEALTH WARNINGS IN MALAYSIA',
+        title: 'The Hidden Sugar, Non-Dairy Creamer, and Chemical Spike Problem.',
+        paragraphs: [
+          'Walk past late-night stalls or scroll Malaysian social feeds and you will see dozens of instant men energy coffees (kopi kuat) promising instant stamina from a single RM 15 sachet. Yet Malaysian consumer safety advisories repeatedly flag unregulated energy coffee packets more than almost any other supplement category.',
+          'Even when an instant sachet contains no banned synthetic compound, a typical 25-gram packet packs 14 to 18 grams of refined sugar, hydrogenated palm creamer, and heavy caffeine alongside tiny unstandardized root powder traces. The brief rush is followed by blood-sugar fatigue, acid reflux, and restless sleep.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 02 · EXACT MILLIGRAM STANDARDIZATION INSIDE BOTANICAL CAPSULES',
+        title: 'Why 0g Sugar Plant Capsules Outperform Instant Coffee Blends.',
+        paragraphs: [
+          'Encapsulated botanical extracts eliminate sugar, creamer, and flavor masking completely. Each capsule inside Horsemen (500mg), Hammer of Thor (500mg veg), Grow XL (550mg), or Magnum Pump XR (600mg) delivers concentrated standardized actives—such as 100:1 Eurycoma longifolia, 60%-saponin Tribulus, or dual L-Arginine and L-Citrulline—in sealed moisture-protected HPMC shells.',
+          'Crucially, as nutritional biochemistry shows, strong coffee tannins actually chelate trace minerals like Zinc when mixed together in one mug. Separating your pure herbal capsule from regular morning kopi by 60 minutes maximizes real absorption.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 03 · COST PER SERVING: RM 20 SACHETS VS. RM 4.77 DAILY CAPSULES',
+        title: 'Doing the Honest 30-Day Ringgit Math for Malaysian Men.',
+        paragraphs: [
+          'Many buyers assume single energy coffee packets are cheaper because each sachet costs RM 10 to RM 25. Over 20 to 30 servings per month, buying RM 15 packets costs RM 300 to RM 450 monthly with zero cumulative endocrine conditioning.',
+          'By contrast, a full 30-capsule bottle of Grow XL or Magnum Pump XR is RM 159.00 (RM 5.30/day) and drops to RM 4.77/day on the 2-bottle RM 286.00 bundle—delivering consistent 24-hour vitality at a fraction of sachet spending.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 04 · HOW TO TRANSITION SAFELY FROM ENERGY COFFEE TO CAPSULES',
+        title: 'A Clean 7-Day Reset for Better Energy and Cardiovascular Calm.',
+        paragraphs: [
+          'If you previously relied on heavy kopi kuat packets, pause all unregulated sachets for 48 hours, hydrate with 2.5L–3.0L of plain water daily, and begin 1 standardized botanical capsule daily after a balanced meal.',
+          'Select Grow XL (30 caps) for smooth morning endurance, Horsemen (20 caps) for concentrated Tongkat Ali + Black Maca reserve, or Hammer of Thor (20 veg caps) for Tribulus saponin conditioning via onyxmen.my or WhatsApp +60 14-298 5919.',
+        ],
+      },
+    ],
+    protocolSteps: [
+      { code: 'KPK-01 · AUDIT', title: 'Check Ingredient Labels for Sugar & Hidden Stimulants', metric: '0g Sugar / Creamer', desc: 'Avoid mystery instant coffee packets promising instant 20-minute drug-like surges.' },
+      { code: 'KPK-02 · SEPARATE', title: 'Keep Normal Morning Kopi 60 Minutes Away From Capsules', metric: '60-Min Tannin Gap', desc: 'Enjoy regular Malaysian coffee without blocking herbal and Zinc uptake.' },
+      { code: 'KPK-03 · SWITCH', title: 'Start a Structured 20-Day or 30-Day Capsule Reserve', metric: 'Measured 500–600mg', desc: 'Build steady endurance without caffeine crashes or 3:00 AM insomnia.' },
+      { code: 'KPK-04 · COMPARE', title: 'Save RM 150+/Month vs. RM 15–RM 25 Sachets', metric: 'RM 4.77 – RM 7.15', desc: '2-Bottle RM 286 (-10% Free COD) beats recurring single-sachet costs.' },
+      { code: 'KPK-05 · VERIFY', title: 'Inspect Your Sealed Bottle on COD Delivery First', metric: 'OM Fulfilment Box', desc: 'Zero upfront risk across Semenanjung, Sabah, and Sarawak.' },
+    ],
+    faqs: [
+      { questionEn: 'Are herbal vitality capsules safer than instant kopi kuat energy coffee in Malaysia?', answerEn: 'Standardized pure botanical capsules contain 0g sugar, 0g creamer, exact milligram dosages, and no excessive caffeine surge, whereas unregulated energy coffee sachets are frequently flagged for hidden synthetic drugs and heavy sugar loads.' },
+      { questionEn: 'Why do some energy coffees cause headaches and rapid heartbeat?', answerEn: 'Sudden throbbing headaches, flushed face, and racing pulse are classic warning signs of excessive synthetic stimulants or undeclared chemical adulterants inside unverified sachets.' },
+      { questionEn: 'Which Onyxmen capsule is best for someone switching away from kopi kuat?', answerEn: 'Choose Horsemen (20 caps x 500mg Tongkat Ali 100:1 + Black Maca) for concentrated evening reserve, or Grow XL (30 caps) for steady 30-day all-day energy.' },
+      { questionEn: 'How much does switching to a 2-bottle capsule cycle cost in Malaysia?', answerEn: 'Two bottles cost RM 286 (10% OFF vs RM 318) with complimentary discreet Cash On Delivery nationwide—as low as RM 4.77 per day on 30-capsule formulas.' },
+    ],
+  },
+  {
+    guideNumber: 27,
+    microStep: 'ONYX-STD',
+    guideCode: 'GUIDE-27 · MEN OVER 40 & 50 VITALITY MALAYSIA',
+    slug: 'mens-vitality-stamina-supplement-guide-over-40-50-malaysia',
+    canonicalEnPath: '/guides/mens-vitality-stamina-supplement-guide-over-40-50-malaysia/',
+    alternateMsPath: '/ms/panduan/panduan-suplemen-tenaga-lelaki-umur-40-dan-50-malaysia/',
+    enOutputPaths: ['guides/mens-vitality-stamina-supplement-guide-over-40-50-malaysia/index.html'],
+    watermark: 'MEN 40+ 50+ 27',
+    primaryProductSlug: 'grow-xl',
+    heroImage: '/assets/products/grow-xl-stage.webp',
+    portraitImage: '/assets/products/grow-xl-portrait.webp',
+    publishedDate: '2026-11-26T08:00:00+08:00',
+    updatedDate: '2026-11-26T08:00:00+08:00',
+    readingTime: '12 Min Age 40–55 Conditioning Guide',
+    seoTitle: 'Mens Stamina & Vitality Guide Over 40 & 50 in Malaysia 2026',
+    metaDescription: '✓ Practical stamina & vitality supplement guide for Malaysian men over 40 & 50: Tongkat Ali 100:1, Maca, nitric oxide blood flow & discreet RM159 COD.',
+    kicker: 'ONYX-STD · PROTOCOL GUIDE 27 · SUSTAINABLE ENDOCRINE & VASCULAR SUPPORT FOR MEN AGED 40 TO 55+',
+    headline: 'Men Over 40 &amp; 50 Stamina Guide Malaysia: <span class="foil-champagne-text">Sustainable Botanical &amp; Blood-Flow Strategy.</span>',
+    taxonomyStrip: [
+      '01 · AGE 40+ SHIFT: GRADUAL FREE-TESTOSTERONE & NO DECLINE',
+      '02 · HEART-FIRST PRIORITY: ZERO HARSH SYNTHETIC SPIKES',
+      '03 · TWO-PILLAR SUPPORT: ADAPTOGENS + ENDOTHELIAL FLOW',
+      '04 · CONTINUITY PLAN: 60–90 DAY RM 286 / RM 405 CYCLES',
+    ],
+    executiveSummary: 'A measured, cardiovascular-conscious botanical guide for Malaysian executives, business owners, and fathers aged 40 to 55+ experiencing afternoon burnout, slower workout recovery, and age-related circulation decline.',
+    telemetry: [
+      { key: '01 · TARGET GROUP', val: 'Men Aged 40 – 55+', sub: 'Professionals & fathers balancing stress and sleep' },
+      { key: '02 · KEY PATHWAYS', val: 'Endocrine + Vascular', sub: 'Tongkat Ali 100:1, Tribulus 60% & L-Citrulline NO' },
+      { key: '03 · SAFETY RULE', val: 'Doctor Check If Meds', sub: 'Consult physician if taking BP or heart prescriptions' },
+      { key: '04 · IDEAL CYCLE', val: '60 to 90 Days', sub: '2 Bottles RM 286 (-10%) or 3 Bottles RM 405 (-15%)' },
+    ],
+    pinnedSummaryBullets: [
+      'After age 40, gradual declines in free testosterone (~1% yearly) and endothelial nitric oxide production explain why recovery slows even with good sleep',
+      'Men over 40 and 50 should avoid illicit instant stimulants and prioritize gentle, standardized botanical conditioning paired with resistance exercise',
+      'Grow XL (30 caps) and Hammer of Thor (20 veg caps) address baseline adaptogenic vitality, while Magnum Pump XR supports stimulant-free vascular circulation',
+      'Always consult your Malaysian physician before starting any herbal supplement if you take prescription blood-pressure, nitrate, or diabetes medications',
+    ],
+    chapters: [
+      {
+        kicker: 'CHAPTER 01 · WHAT ACTUALLY CHANGES IN MALE PHYSIOLOGY AFTER AGE 40',
+        title: 'Understanding Cortisol Load, Free Testosterone, and Micro-Circulation.',
+        paragraphs: [
+          'Many Malaysian men in their 40s and 50s notice the same pattern: heavier 3:00 PM brain fog, slower recovery after badminton or brisk walking, and less reliable evening vitality despite eating reasonably well. Two normal biological shifts drive this—rising SHBG binding free testosterone and gradual decline in vascular endothelial nitric oxide synthesis.',
+          'Chronic career pressure, Klang Valley traffic, and sub-6-hour sleep elevate cortisol, which further suppresses natural androgenic output. Addressing both stress adaptation and vascular flow gently is far smarter than chasing harsh synthetic quick fixes.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 02 · SELECTING THE RIGHT FORMULA FOR MEN OVER 40 VS. OVER 50',
+        title: 'Matching Capsule Architecture to Real Cardiovascular Comfort.',
+        paragraphs: [
+          'For men aged 40 to 49 dealing primarily with workday fatigue and declining gym momentum, Grow XL (30 Capsules x 550mg) provides an effortless single morning capsule combining Tongkat Ali and Peruvian Maca for 30 continuous days.',
+          'For men aged 45 to 55+ who prefer 100% plant-derived vegetarian capsules or prioritize clean blood-flow warmth without caffeine, Hammer of Thor (20 Veg. Capsules, 60% Tribulus Saponins) or Magnum Pump XR (30 Black Capsules, 0mg caffeine L-Arginine + L-Citrulline) deliver targeted support without nervous jitters.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 03 · BLOOD PRESSURE, DIABETES & PRESCRIPTION MEDICATION CAUTION',
+        title: 'Responsible Supplement Habits for Mature Malaysian Gentlemen.',
+        paragraphs: [
+          'Transparency matters more after age 40 than at age 22. Standardized botanicals contain zero hidden prescription drugs, yet anyone actively taking hypertension medications, blood thinners, nitrates, or diabetes drugs should show the full ingredient panel to their family doctor or pharmacist first.',
+          'Never double-dose capsules to chase faster onset. Steady 1-capsule daily consistency alongside 30 minutes of brisk walking or resistance training three times weekly produces durable energy gains.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 04 · WHY 60-DAY AND 90-DAY CYCLES FIT AGE 40+ METABOLISM BEST',
+        title: 'Giving Mature Endocrine Pathways Time to Respond Properly.',
+        paragraphs: [
+          'While a 26-year-old may notice herbal conditioning by Day 7, men in their late 40s and 50s often experience peak benefits between Weeks 4 and 8 as tissue saturation and sleep architecture improve together.',
+          'Locking in the 2-Bottle RM 286.00 (10% OFF + Free COD) or 3-Bottle RM 405.00 (15% OFF) pack through onyxmen.my or WhatsApp +60 14-298 5919 keeps daily cost between RM 4.50 and RM 6.75 with 100% unmarked plain-box delivery.',
+        ],
+      },
+    ],
+    protocolSteps: [
+      { code: 'M40-01 · SCREEN', title: 'Review Prescription Meds With Your Doctor First', metric: 'Heart-First Rule', desc: 'Mandatory safety check if managing hypertension, diabetes, or cardiac care.' },
+      { code: 'M40-02 · CHOOSE', title: 'Pick Adaptogen Core (Grow XL/Hammer) or NO Flow (Magnum)', metric: '0mg Stimulants', desc: 'Select smooth botanical conditioning with zero harsh caffeine jitters.' },
+      { code: 'M40-03 · MOVE', title: 'Combine Daily Capsule With 3x Weekly Strength or Brisk Walks', metric: 'Natural T-Boost', desc: 'Resistance exercise amplifies Tongkat Ali and vascular response after age 40.' },
+      { code: 'M40-04 · COMMIT', title: 'Run a Full 60-to-90 Day Uninterrupted Conditioning Cycle', metric: 'Weeks 4–8 Peak', desc: 'Mature metabolism rewards steady continuity over sporadic weekend pills.' },
+      { code: 'M40-05 · PRIVACY', title: 'Order Discreet Inspect-First COD to Home or Office', metric: 'RM 286 / RM 405', desc: 'Unbranded OM Fulfilment carton nationwide across all 16 Malaysian states.' },
+    ],
+    faqs: [
+      { questionEn: 'Which Onyxmen supplement is best for Malaysian men over 40 and 50?', answerEn: 'Grow XL (30 caps) is ideal for effortless daily morning vitality, Hammer of Thor (20 veg caps) suits men preferring plant-shell Tribulus saponins, and Magnum Pump XR (0mg caffeine) targets vascular circulation.' },
+      { questionEn: 'Can men with high blood pressure or diabetes take herbal vitality capsules?', answerEn: 'If you take prescription medications for blood pressure, heart conditions, or diabetes, always consult your doctor with the ingredient label before starting any herbal or L-Arginine supplement.' },
+      { questionEn: 'How long do men over 45 usually take to feel botanical supplement results?', answerEn: 'Most mature buyers report noticeable daytime stamina and recovery gains between Weeks 2 and 6 of consistent daily use, making 2-bottle (60-day) or 3-bottle (90-day) cycles ideal.' },
+      { questionEn: 'Will the parcel reveal supplement branding at my office or condo guardhouse?', answerEn: 'Never. Every order ships in a plain unmarked parcel labelled solely with OM Fulfilment Logistics.' },
+    ],
+  },
+  {
+    guideNumber: 28,
+    microStep: 'ONYX-STD',
+    guideCode: 'GUIDE-28 · WHY HERBAL SUPPLEMENTS FEEL SLOW',
+    slug: 'why-herbal-vitality-supplements-feel-slow-5-mistakes-malaysia',
+    canonicalEnPath: '/guides/why-herbal-vitality-supplements-feel-slow-5-mistakes-malaysia/',
+    alternateMsPath: '/ms/panduan/kenapa-suplemen-herba-lambat-berkesan-5-kesilapan-lelaki-malaysia/',
+    enOutputPaths: ['guides/why-herbal-vitality-supplements-feel-slow-5-mistakes-malaysia/index.html'],
+    watermark: '5 MISTAKES 28',
+    primaryProductSlug: 'hammer-of-thor',
+    heroImage: '/assets/products/lineup-hero-stage.webp',
+    portraitImage: '/assets/products/hammer-of-thor-portrait.webp',
+    publishedDate: '2026-11-26T08:00:00+08:00',
+    updatedDate: '2026-11-26T08:00:00+08:00',
+    readingTime: '11 Min Troubleshooting & Bioavailability Audit',
+    seoTitle: 'Why Herbal Vitality Supplements Feel Slow: 5 Mistakes MY Men',
+    metaDescription: '✓ Why Tongkat Ali, Maca & Tribulus feel slow in Malaysia: 5 mistakes (wrong meal timing, kopi tannins, low water, stopping at Day 7 & fake RM35 bottles).',
+    kicker: 'ONYX-STD · PROTOCOL GUIDE 28 · DIAGNOSTIC TROUBLESHOOTING FOR MALAYSIAN BOTANICAL SUPPLEMENT USERS',
+    headline: 'Why Herbal Supplements Feel Slow: <span class="foil-champagne-text">5 Mistakes Malaysian Men Make &amp; How to Fix Them.</span>',
+    taxonomyStrip: [
+      '01 · MISTAKE 1: EXPECTING 30-MIN CHEMICAL DRUG ONSET',
+      '02 · MISTAKE 2: SWALLOWING WITH KOPI O OR EMPTY STOMACH',
+      '03 · MISTAKE 3: TROPICAL DEHYDRATION BELOW 1.5L WATER',
+      '04 · MISTAKE 4: STOPPING AT DAY 7 OR BUYING FAKE STOCK',
+    ],
+    executiveSummary: 'A practical 5-point diagnostic guide explaining why genuine Tongkat Ali, Maca, Tribulus, and L-Arginine capsules sometimes feel subtle during Week 1—and the exact adjustments that unlock full physiological performance.',
+    telemetry: [
+      { key: '01 · ROOT CAUSE #1', val: 'Wrong Timing / Kopi', sub: 'Tannins & fasting reduce saponin & Zinc absorption' },
+      { key: '02 · ROOT CAUSE #2', val: 'Chronic Dehydration', sub: 'Below 2.5L water in 33°C Malaysia restricts flow' },
+      { key: '03 · ROOT CAUSE #3', val: 'Quitting at Day 7', sub: 'Stopping right before Week 2–4 tissue saturation' },
+      { key: '04 · ROOT CAUSE #4', val: 'Fake RM 35 Bottles', sub: 'Inert rice-flour counterfeits have 0% active herbs' },
+    ],
+    pinnedSummaryBullets: [
+      'Mistake 1: Confusing pure standardized botanicals (cumulative 7–30 day conditioning) with illicit synthetic pills that force risky 30-minute blood-pressure spikes',
+      'Mistake 2: Washing capsules down with concentrated kopi O or teh tarik whose tannins chelate Zinc and blunt bioavailability',
+      'Mistake 3: Drinking under 1.5 liters of water in Malaysia humid heat, starving vascular nitric oxide and herbal transport',
+      'Mistake 4 & 5: Quitting inconsistently after 5–7 days, or unknowingly swallowing cheap RM 30–RM 55 counterfeit starch bottles',
+    ],
+    chapters: [
+      {
+        kicker: 'CHAPTER 01 · MISTAKE 1 & 2: EXPECTING INSTANT DRUG RUSHES OR MIXING WITH KOPI',
+        title: 'Fixing Unrealistic Onset Expectations and Tannin Interference.',
+        paragraphs: [
+          'The number-one reason men complain that a botanical supplement feels slow is comparing natural plant extracts against illegal synthetic pills. Pure Tongkat Ali 100:1, Black Maca, and 60%-saponin Tribulus nourish endocrine balance steadily—meaning smooth baseline energy builds across Days 7 to 21 rather than hitting like a headache-inducing chemical jolt in 20 minutes.',
+          'The second silent culprit is swallowing capsules directly alongside hot kopi O kaw or teh tarik. Simply shifting your capsule 30–45 minutes after a meal and keeping a 60-minute gap from coffee or tea immediately improves gut uptake.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 02 · MISTAKE 3: TROPICAL DEHYDRATION & POOR SLEEP HYGIENE',
+        title: 'Why Vascular Supplements Cannot Perform Inside a Dehydrated Body.',
+        paragraphs: [
+          'In Malaysia year-round 32°C–35°C humidity and air-conditioned offices, many men survive on two sweet drinks and under 1.2 liters of plain water daily. Mild dehydration shrinks plasma volume, making nitric oxide circulation (Magnum Pump XR) and herbal endurance feel muted.',
+          'Raising plain water intake to 2.5–3.0 liters daily and securing 7 hours of dark sleep often doubles perceived stamina within 72 hours without changing your capsule dosage.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 03 · MISTAKE 4: IRREGULAR WEEKEND-ONLY DOSING & QUITTING AT DAY 7',
+        title: 'Why Consistency Across Days 14 to 30 Unlocks Peak Results.',
+        paragraphs: [
+          'Taking one capsule on Friday night, skipping Monday through Thursday, and judging the bottle after seven days guarantees underwhelming results. Adaptogenic roots require daily steady-state plasma levels across 20 to 40 consecutive days.',
+          'Set a simple daily phone alarm after breakfast (Grow XL) or after dinner (Horsemen / Hammer of Thor) so zero days are missed during your first full cycle.',
+        ],
+      },
+      {
+        kicker: 'CHAPTER 04 · MISTAKE 5: UNKNOWINGLY BUYING COUNTERFEIT STARCH CAPSULES',
+        title: 'How to Verify Authentic Stock Before Spending Another Ringgit.',
+        paragraphs: [
+          'If you finished an entire bottle purchased for RM 35–RM 55 from an unverified seller and felt absolutely zero difference, the odds are high you received empty filler powder rather than standardized extracts.',
+          'Verify authentic factory-sealed bottles with inspect-first COD via onyxmen.my or WhatsApp +60 14-298 5919—uniformly priced at RM 159 (1 bottle), RM 286 (2 bottles, -10% Free COD), and RM 405 (3 bottles, -15%).',
+        ],
+      },
+    ],
+    protocolSteps: [
+      { code: 'FIX-01 · TIMING', title: 'Move Adaptogens 30–45 Min Post-Meal & 60 Min From Kopi', metric: 'Higher Uptake', desc: 'Eliminates tannin binding and unlocks fat-soluble saponin absorption.' },
+      { code: 'FIX-02 · HYDRATE', title: 'Hit 2.5L–3.0L Plain Water Every Single Day', metric: 'Full Plasma Flow', desc: 'Essential for endothelial circulation in Malaysia tropical climate.' },
+      { code: 'FIX-03 · DAILY', title: 'Switch From Random Weekend Use to Daily Alarm Consistency', metric: '20–30 Days Straight', desc: 'Builds steady adaptogenic saturation across Weeks 2 through 4.' },
+      { code: 'FIX-04 · SLEEP', title: 'Protect 7 Hours Sleep & Cut Heavy 1:00 AM Suppers', metric: 'Hormone Reset', desc: 'Prevents high cortisol from cancelling out daytime botanical support.' },
+      { code: 'FIX-05 · SOURCE', title: 'Replace Unverified RM 35 Stock With Sealed Authentic COD', metric: 'RM 159 / RM 286', desc: 'Inspect your induction-sealed bottle first before paying the courier.' },
+    ],
+    faqs: [
+      { questionEn: 'Why did I not feel anything on Day 1 of taking Tongkat Ali or Hammer of Thor?', answerEn: 'Genuine standardized herbal extracts contain zero illegal instant chemical stimulants. They work cumulatively over Days 7 to 30 of consistent daily dosing, proper hydration, and post-meal timing.' },
+      { questionEn: 'Should I take 2 or 3 capsules at once if Day 1 feels mild?', answerEn: 'No. Never exceed recommended daily servings. Fix meal timing, coffee spacing (60 minutes), hydration (2.5L–3.0L), and daily consistency instead.' },
+      { questionEn: 'Can skipping days ruin my herbal vitality supplement results?', answerEn: 'Irregular dosing prevents adaptogenic herbs like Tongkat Ali, Maca, and Tribulus from reaching steady tissue saturation. Taking 1 capsule at the same hour daily produces much stronger results.' },
+      { questionEn: 'How do I know if my previous bottle was fake?', answerEn: 'Key counterfeit red flags include prices below RM 70, loose blister strips instead of sealed 20- or 30-capsule bottles, missing induction foil liners, or sudden severe headaches.' },
+    ],
+  }
+);
+
 export function renderAllGuidesCrossNavigationSection(currentSlug = '') {
   const rowsHtml = GUIDE_DOSSIERS.map((g) => {
     const isCurrent = g.slug === currentSlug;
@@ -4833,7 +5095,7 @@ export function renderMasterGuidesIndexPage() {
         </h3>
 
         <p style="color:var(--text-muted-alabaster);font-size:0.96rem;line-height:1.76;">
-          ${esc(g.executiveSummary)}
+          ${esc(g.guideNumber <= 12 ? g.executiveSummary : (g.executiveSummary.split('—')[0].split('.')[0] + '.'))}
         </p>
 
 
@@ -4842,15 +5104,7 @@ export function renderMasterGuidesIndexPage() {
           <a href="${esc(g.canonicalEnPath)}" class="cta-foil-primary">
             <span>READ FULL GUIDE #${String(g.guideNumber).padStart(2, '0')} (${esc(g.microStep)}) →</span>
           </a>
-          <button
-            type="button"
-            class="cta-hairline-secondary"
-            data-open-order-drawer="true"
-            data-order-product="${esc(g.primaryProductSlug)}"
-            data-order-qty="1"
-          >
-            <span>Reserve Anchor Bottle · RM 159</span>
-          </button>
+
         </div>
       </article>`;
   }).join('\n');

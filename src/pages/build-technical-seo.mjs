@@ -48,6 +48,13 @@ const LASTMOD_DATE = '2026-11-05';
 const UPDATED_GUIDES_DATE = '2026-11-10';
 const WAVE2_GUIDES_DATE = '2026-11-11';
 const WAVE3_GUIDES_DATE = '2026-11-13';
+const WAVE6_GUIDES_DATE = '2026-11-26';
+const WAVE6_GUIDE_ROUTES = new Set([
+  '/guides/', '/ms/panduan/',
+  '/guides/herbal-vitality-capsules-vs-energy-coffee-kopi-kuat-malaysia/', '/ms/panduan/kapsul-herba-lelaki-vs-kopi-kuat-tenaga-malaysia/',
+  '/guides/mens-vitality-stamina-supplement-guide-over-40-50-malaysia/', '/ms/panduan/panduan-suplemen-tenaga-lelaki-umur-40-dan-50-malaysia/',
+  '/guides/why-herbal-vitality-supplements-feel-slow-5-mistakes-malaysia/', '/ms/panduan/kenapa-suplemen-herba-lambat-berkesan-5-kesilapan-lelaki-malaysia/',
+]);
 const WAVE5_GUIDES_DATE = '2026-11-24';
 const WAVE5_GUIDE_ROUTES = new Set([
   '/guides/', '/ms/panduan/',
@@ -562,8 +569,10 @@ function renderUrlsetXml(entries, bannerComment) {
         )
         .join('\n');
 
-      const routeLastmod = WAVE5_GUIDE_ROUTES.has(entry.routePath)
-        ? WAVE5_GUIDES_DATE
+      const routeLastmod = WAVE6_GUIDE_ROUTES.has(entry.routePath)
+        ? WAVE6_GUIDES_DATE
+        : WAVE5_GUIDE_ROUTES.has(entry.routePath)
+          ? WAVE5_GUIDES_DATE
         : WAVE4_GUIDE_ROUTES.has(entry.routePath)
           ? WAVE4_GUIDES_DATE
         : WAVE3_GUIDE_ROUTES.has(entry.routePath)
@@ -609,11 +618,11 @@ function buildSitemapIndexXml() {
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>https://www.onyxmen.my/sitemap-en.xml</loc>
-    <lastmod>${WAVE5_GUIDES_DATE}</lastmod>
+    <lastmod>${WAVE6_GUIDES_DATE}</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://www.onyxmen.my/sitemap-ms.xml</loc>
-    <lastmod>${WAVE5_GUIDES_DATE}</lastmod>
+    <lastmod>${WAVE6_GUIDES_DATE}</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://www.onyxmen.my/sitemap-images.xml</loc>
@@ -881,6 +890,9 @@ All four Onyxmen formulations share a uniform price structure so Malaysian buyer
 - [Original Men's Supplement Price Guide Malaysia 2026 (EN)](https://www.onyxmen.my/guides/original-mens-vitality-supplement-price-guide-malaysia-2026/) | [BM](https://www.onyxmen.my/ms/panduan/senarai-harga-hammer-of-thor-horsemen-grow-xl-original-malaysia/)
 - [Herbal Capsule Diet & Caffeine Rules Malaysia (EN)](https://www.onyxmen.my/guides/herbal-vitality-capsule-diet-caffeine-rules-malaysia/) | [BM](https://www.onyxmen.my/ms/panduan/pantang-larang-makan-kapsul-herba-lelaki-kopi-air-kelapa-malaysia/)
 - [Magnum Pump XR Nitric Oxide Gym Review Malaysia 2026 (EN)](https://www.onyxmen.my/guides/magnum-pump-xr-review-nitric-oxide-gym-malaysia/) | [BM](https://www.onyxmen.my/ms/panduan/review-magnum-pump-xr-malaysia-suplemen-gym-nitrik-oksida/)
+- [Herbal Vitality Capsules vs Kopi Kuat Energy Coffee Malaysia (EN)](https://www.onyxmen.my/guides/herbal-vitality-capsules-vs-energy-coffee-kopi-kuat-malaysia/) | [BM](https://www.onyxmen.my/ms/panduan/kapsul-herba-lelaki-vs-kopi-kuat-tenaga-malaysia/)
+- [Men's Stamina & Vitality Guide Over 40 & 50 Malaysia (EN)](https://www.onyxmen.my/guides/mens-vitality-stamina-supplement-guide-over-40-50-malaysia/) | [BM](https://www.onyxmen.my/ms/panduan/panduan-suplemen-tenaga-lelaki-umur-40-dan-50-malaysia/)
+- [Why Herbal Vitality Supplements Feel Slow: 5 Mistakes Malaysia (EN)](https://www.onyxmen.my/guides/why-herbal-vitality-supplements-feel-slow-5-mistakes-malaysia/) | [BM](https://www.onyxmen.my/ms/panduan/kenapa-suplemen-herba-lambat-berkesan-5-kesilapan-lelaki-malaysia/)
 - [Discreet Packaging & COD Policy](https://www.onyxmen.my/discreet-shipping/)
 - [Complete AI Knowledge Encyclopedia (llms-full.txt)](https://www.onyxmen.my/llms-full.txt)
 
