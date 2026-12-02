@@ -5,8 +5,24 @@
   "ownerEmail": "waleedshoaibofficial@gmail.com",
   "createdAtIso": "2026-11-11T08:38:11.145Z",
   "totalFormOrders": 0,
-  "totalWhatsappClicks": 2,
+  "totalWhatsappClicks": 3,
   "entries": [
+    {
+      "id": "#WA-6581",
+      "type": "WHATSAPP_CLICK",
+      "formula": "GROW XL x 2",
+      "totalMyr": "RM 286 (10% OFF)",
+      "triggerSource": "floating-wa-dock",
+      "customerName": "",
+      "customerPhone": "",
+      "customerAddress": "",
+      "pageUrl": "https://www.onyxmen.my/products/grow-xl/",
+      "referrer": "https://www.google.com/",
+      "mytTimestamp": "02/12/2026, 10:34:34 pm",
+      "recordedAtUtc": "2026-12-02T14:34:34.348Z",
+      "countryEdge": "BD",
+      "cityEdge": "Narsingdi"
+    },
     {
       "id": "#WA-6425",
       "type": "WHATSAPP_CLICK",
@@ -38,5 +54,5 @@
       "recordedAtUtc": "2026-11-11T03:46:00.000Z"
     }
   ],
-  "lastUpdatedAtUtc": "2026-11-17T13:47:16.057Z"
+  "lastUpdatedAtUtc": "2026-12-02T14:34:34.841Z"
 }
