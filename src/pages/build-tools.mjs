@@ -31,7 +31,7 @@ const TOOLS_EDITORIAL_CSS = `
   .onyx-tool-stage {
     background: #07080B;
     color: #F4F1EA;
-    padding: clamp(2rem, 4vw, 3.6rem) clamp(1.25rem, 3.5vw, 3rem);
+    padding: clamp(2rem, 4vw, 3.6rem) clamp(1.25rem, 3.5vw, 3rem) 5.5rem;
     border-top: 1px solid rgba(212, 175, 55, 0.28);
     border-bottom: 1px solid rgba(212, 175, 55, 0.22);
     margin: 0 0 2rem 0;
@@ -335,7 +335,7 @@ function renderAuthenticityToolPage(isMs) {
             <span id="auth-official-spec"> Hammer of Thor · SKU ONYX-HT-20 · 20 Veg. Capsules · RM 159 / RM 286 (-10%) / RM 405 (-15%)</span>
           </div>
           <div class="onyx-action-bar">
-            <button type="button" id="auth-order-btn" class="onyx-cta-gold" data-open-order-drawer="true" data-order-product="hammer-of-thor" data-order-qty="2">${isMs ? 'Tempah Original COD · 2 Botol RM 286 (-10%)' : 'Order Verified COD · 2 Bottles RM 286 (-10%)'}</button>
+            <button type="button" id="auth-order-btn" class="onyx-cta-gold" data-quick-add="hammer" data-open-order-drawer="true" data-order-product="hammer-of-thor" data-order-qty="2">${isMs ? 'Tempah Original COD · 2 Botol RM 286 (-10%)' : 'Order Verified COD · 2 Bottles RM 286 (-10%)'}</button>
             <a id="auth-wa-link" class="onyx-cta-outline" href="https://wa.me/60142985919" target="_blank" rel="noopener noreferrer">${isMs ? 'Sahkan Foto Botol Di WhatsApp' : 'Verify Photo on KL WhatsApp Desk'}</a>
           </div>
         </aside>
@@ -373,8 +373,10 @@ function renderAuthenticityToolPage(isMs) {
         else { fill.style.background = '#38A169'; badge.className = 'onyx-verdict-tag onyx-verdict-safe'; badge.textContent = isMs ? 'LULUS PIAWAIAN ASLI' : 'VERIFIED AUTHENTIC PROFILE'; head.textContent = isMs ? 'Menepati Penanda Ketulenan Rasmi Onyxmen Malaysia' : 'Matches Official Onyxmen Malaysia Authenticity Standards'; }
         document.getElementById('auth-findings').innerHTML = notes.map(function(n){ return '<li>' + n + '</li>'; }).join('');
         document.getElementById('auth-official-spec').textContent = ' ' + (isMs ? s.specMs : s.specEn);
+        var QMAP = { 'horsemen': 'horsemen', 'hammer-of-thor': 'hammer', 'grow-xl': 'growxl', 'magnum-pump-xr': 'magnum' };
         var btn = document.getElementById('auth-order-btn');
         btn.setAttribute('data-order-product', state.sku);
+        btn.setAttribute('data-quick-add', QMAP[state.sku] || 'hammer');
         btn.textContent = isMs ? 'Tempah ' + s.name + ' Original · 2 Botol RM 286 (-10%)' : 'Order Verified ' + s.name + ' · 2 Bottles RM 286 (-10%)';
         var waMsg = isMs ? 'Hi Onyxmen KL, saya guna Alat Semak Botol Original untuk ' + s.name + ' (RM ' + state.price + ', Skor ' + score + '/100). Saya ingin sahkan stok original & COD RM 286.' : 'Hi Onyxmen KL, I checked ' + s.name + ' on the Authenticity Checker (RM ' + state.price + ', Risk ' + score + '/100). Please confirm verified COD (2 Bottles RM 286).';
         document.getElementById('auth-wa-link').href = 'https://wa.me/60142985919?text=' + encodeURIComponent(waMsg);
@@ -539,7 +541,7 @@ function renderFormulaFinderPage(isMs) {
           <div id="finder-clock"></div>
           <div id="finder-safety-note" style="font-size:0.8rem;color:#F5C76B;margin-top:0.95rem;line-height:1.55;"></div>
           <div class="onyx-action-bar">
-            <button type="button" id="finder-order-btn" class="onyx-cta-gold" data-open-order-drawer="true" data-order-product="grow-xl" data-order-qty="2">${isMs ? 'Tempah Grow XL · 2 Botol RM 286 (-10%)' : 'Reserve Grow XL · 2 Bottles RM 286 (-10%)'}</button>
+            <button type="button" id="finder-order-btn" class="onyx-cta-gold" data-quick-add="growxl" data-open-order-drawer="true" data-order-product="grow-xl" data-order-qty="2">${isMs ? 'Tempah Grow XL · 2 Botol RM 286 (-10%)' : 'Reserve Grow XL · 2 Bottles RM 286 (-10%)'}</button>
             <a id="finder-wa-link" class="onyx-cta-outline" href="https://wa.me/60142985919" target="_blank" rel="noopener noreferrer">${isMs ? 'Hantar Jadual Ini Ke WhatsApp KL' : 'Send This Schedule to KL WhatsApp'}</a>
           </div>
         </aside>
@@ -562,11 +564,21 @@ function renderFormulaFinderPage(isMs) {
         document.getElementById('finder-daily-cost').textContent = m.dayCost + ' / ' + (isMs ? 'HARI (2 BOTOL)' : 'DAY (2-PACK)');
         document.getElementById('finder-why').textContent = isMs ? m.whyMs : m.whyEn;
         var rows = [];
-        if (state.goal === 'gym' || state.shift === 'gym') {
+        var isAfternoonTea = state.coffee === 'afternoon';
+        var teaRow = { t: '3:00 PM', d: isMs ? 'Teh Tarik petang dibenarkan — kekalkan jarak 60 minit daripada sebarang kapsul.' : 'Afternoon teh tarik is fine — keep a 60-minute buffer from any capsule dose.' };
+        if (state.shift === 'night' && state.goal === 'gym') {
+          if (isAfternoonTea) rows.push(teaRow);
+          rows.push({ t: '5:15 PM', d: isMs ? 'Hidangan ringan pra-gim sebelum syif malam (protein + karbohidrat sederhana).' : 'Light pre-workout meal before night shift (lean protein + moderate carbs).' });
+          rows.push({ t: '6:00 PM', d: isMs ? 'Telan 1 kapsul ' + m.name + ' bersama 350ml air suhu bilik (40 min sebelum gim).' : 'Take 1 capsule ' + m.name + ' with 350ml room-temp water (40 min pre-workout).' });
+          rows.push({ t: '6:45 PM', d: isMs ? 'Sesi gim pra-syif malam — aliran darah Nitrik Oksida 0mg kafein tanpa letih melampau.' : 'Pre-shift gym training — 0mg caffeine Nitric Oxide flow with zero crash during night duty.' });
+          rows.push({ t: '9:00 PM+', d: isMs ? 'Mula syif malam & cukupkan 2.5L–3.0L air kosong sepanjang tugas.' : 'Begin night shift hydrated (2.5L–3.0L plain water across shift hours).' });
+        } else if (state.goal === 'gym' || state.shift === 'gym') {
+          if (isAfternoonTea) rows.push(teaRow);
           rows.push({ t: '6:15 PM', d: isMs ? 'Makan ringan sebelum latihan (protein + karbohidrat sederhana).' : 'Light pre-training meal (lean protein + moderate carbs).' });
           rows.push({ t: '7:30 PM', d: isMs ? 'Telan 1 kapsul ' + m.name + ' bersama 350ml air suhu bilik (40 min sebelum gim).' : 'Take 1 capsule ' + m.name + ' with 350ml room-temp water (40 min pre-workout).' });
           rows.push({ t: '8:15 PM', d: isMs ? 'Sesi gim / futsal — 0mg kafein memastikan tidur malam kekal lena.' : 'Gym / futsal session — 0mg stimulants preserve deep overnight sleep.' });
         } else if (state.shift === 'night') {
+          if (isAfternoonTea) rows.push(teaRow);
           rows.push({ t: '7:00 PM', d: isMs ? 'Hidangan utama sebelum syif malam (telur, ikan, atau nasi campur).' : 'Main pre-shift meal with healthy dietary fats (eggs, fish, or nasi campur).' });
           rows.push({ t: '7:45 PM', d: isMs ? 'Telan 1 kapsul ' + m.name + ' bersama 300ml air kosong (30–45 min selepas makan).' : 'Take 1 capsule ' + m.name + ' with 300ml plain water (30–45 min post-meal).' });
           rows.push({ t: '9:00 PM+', d: isMs ? 'Jika minum kopi syif malam, tunggu sekurang-kurangnya 60 minit selepas kapsul.' : 'If drinking shift coffee, wait at least 60 minutes after swallowing your capsule.' });
@@ -574,14 +586,13 @@ function renderFormulaFinderPage(isMs) {
           var capTime = state.coffee === 'morning' ? '10:00 AM' : '9:00 AM';
           rows.push({ t: '8:15 AM', d: isMs ? 'Sarapan pagi seimbang' + (state.coffee === 'morning' ? ' + Kopi O / Teh Tarik pagi anda.' : ' bersama air kosong.') : 'Balanced Malaysian breakfast' + (state.coffee === 'morning' ? ' + your regular morning kopi.' : ' with plain water.') });
           rows.push({ t: capTime, d: isMs ? 'Telan 1 kapsul ' + m.name + ' bersama 300ml air suam (jarak 60 min daripada kopi).' : 'Take 1 capsule ' + m.name + ' with 300ml warm water (60-min coffee buffer).' });
-          rows.push({ t: '1:00 – 8:00 PM', d: isMs ? 'Cukupkan 2.5L–3.0L air kosong & elak air kelapa dalam tempoh 2 jam daripada kapsul.' : 'Reach 2.5L–3.0L plain water daily & space coconut water 2 hours away.' });
+          if (isAfternoonTea) rows.push(teaRow);
+          rows.push({ t: '4:00 – 9:00 PM', d: isMs ? 'Cukupkan 2.5L–3.0L air kosong & elak air kelapa dalam tempoh 2 jam daripada kapsul.' : 'Reach 2.5L–3.0L plain water daily & space coconut water 2 hours away.' });
         } else {
+          if (isAfternoonTea) rows.push(teaRow);
           rows.push({ t: '7:30 PM', d: isMs ? 'Makan malam berlauk dengan sumber lemak sihat untuk serapan saponin maksimum.' : 'Balanced dinner with natural dietary fats to maximize saponin bioavailability.' });
           rows.push({ t: '8:15 PM', d: isMs ? 'Telan 1 kapsul ' + m.name + ' bersama 300ml air suam (30–45 min selepas makan malam).' : 'Take 1 capsule ' + m.name + ' with 300ml warm water (30–45 min post-dinner).' });
           rows.push({ t: '11:00 PM', d: isMs ? 'Sasaran 7 jam tidur berkualiti bagi pemulihan hormon semula jadi.' : 'Target 7 hours deep sleep to amplify natural overnight recovery.' });
-        }
-        if (state.coffee === 'afternoon') {
-          rows.push({ t: '3:00 PM', d: isMs ? 'Teh Tarik petang dibenarkan — kekalkan jarak 60 minit daripada sebarang kapsul.' : 'Afternoon teh tarik is fine — keep a 60-minute buffer from any capsule dose.' });
         }
         document.getElementById('finder-clock').innerHTML = rows.map(function(r){
           return '<div class="onyx-clock-row"><span class="onyx-clock-time">' + r.t + '</span><span>' + r.d + '</span></div>';
@@ -590,8 +601,10 @@ function renderFormulaFinderPage(isMs) {
           ? (isMs ? 'Nota Umur ' + state.age + ': Kitaran 60–90 hari (2–3 botol) memberi hasil paling mantap. Rujuk doktor dahulu jika mengambil ubat darah tinggi, jantung, atau kencing manis.' : 'Age ' + state.age + ' Note: 60–90 day continuity (2–3 bottles) yields peak adaptation. Consult your doctor first if taking blood-pressure, cardiac, or diabetes prescriptions.')
           : (isMs ? 'Nota Kitaran (' + state.age + '): Kekalkan 1 kapsul pada jam sama setiap hari selama 20–60 hari untuk hasil adaptogenik maksimum.' : 'Cycle Note (' + state.age + '): Take 1 capsule at the exact same clock hour for 20–60 consecutive days for full adaptogenic conditioning.');
         document.getElementById('finder-safety-note').textContent = ageWarn;
+        var QMAP = { 'horsemen': 'horsemen', 'hammer-of-thor': 'hammer', 'grow-xl': 'growxl', 'magnum-pump-xr': 'magnum' };
         var btn = document.getElementById('finder-order-btn');
         btn.setAttribute('data-order-product', m.slug);
+        btn.setAttribute('data-quick-add', QMAP[m.slug] || 'growxl');
         btn.textContent = isMs ? 'Tempah ' + m.name + ' · 2 Botol RM 286 (-10%)' : 'Reserve ' + m.name + ' · 2 Bottles RM 286 (-10%)';
         var waMsg = isMs ? 'Hi Onyxmen KL, Kalkulator Formula mencadangkan ' + m.name + ' (Umur ' + state.age + ', Syif ' + state.shift + '). Saya ingin tempah pakej 2 Botol RM 286 COD Rahsia.' : 'Hi Onyxmen KL, the Formula Finder matched me to ' + m.name + ' (Age ' + state.age + ', Shift ' + state.shift + '). I want to reserve the 2-Bottle RM 286 Discreet COD pack.';
         document.getElementById('finder-wa-link').href = 'https://wa.me/60142985919?text=' + encodeURIComponent(waMsg);
