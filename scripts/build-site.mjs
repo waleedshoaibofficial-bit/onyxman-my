@@ -66,6 +66,7 @@ export const ORDERED_BUILD_SCRIPTS = [
   'build-guides-en.mjs',
   'build-guides-ms.mjs',
   'build-trust-pages.mjs',
+  'build-tools.mjs',
   'build-technical-seo.mjs',
 ];
 
@@ -244,6 +245,9 @@ function categorizeHtmlRoute(relPath) {
     normalized.startsWith('ms/malaysia/')
   ) {
     return '05. Malaysia 16-State Delivery Hubs (EN + BM)';
+  }
+  if (normalized.startsWith('tools/') || normalized.startsWith('ms/alat/')) {
+    return '08. Interactive Malaysia Buyer Tools (EN + BM)';
   }
   if (normalized.startsWith('guides/') || normalized.startsWith('ms/panduan/')) {
     return '06. Educational & Authenticity Guides (EN + BM)';

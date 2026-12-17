@@ -304,6 +304,23 @@ function buildOptimalSerpMeta(route, rawTitle, rawDesc) {
       title: 'Kenapa Suplemen Herba Lambat Berkesan? 5 Kesilapan Lelaki MY',
       desc: '✓ Ketahui 5 punca kapsul herba lelaki rasa lambat berkesan di Malaysia: salah waktu makan, minum kopi serentak, kurang air, berhenti awal & stok tiruan.',
     },
+    '/tools/authenticity-checker-malaysia/': {
+      title: 'Fake vs Original Supplement Checker Malaysia [2027 Free Tool]',
+      desc: '✓ Free Malaysia Fake vs Original Bottle Risk Checker for Hammer of Thor, Horsemen, Grow XL & Magnum Pump XR: check price, capsule count & seal before COD.',
+    },
+    '/ms/alat/semak-botol-original-malaysia/': {
+      title: 'Semak Botol Original vs Tiruan Malaysia [Alat Percuma 2027]',
+      desc: '✓ Alat percuma semak risiko botol original vs tiruan Hammer of Thor, Horsemen, Grow XL & Magnum Pump XR di Malaysia: semak harga, kapsul & seal sebelum COD.',
+    },
+    '/tools/formula-finder-malaysia/': {
+      title: 'Mens Vitality Formula & Daily Schedule Finder Malaysia [2027]',
+      desc: '✓ Free Malaysia Men Supplement Formula & 24-Hour Schedule Calculator: match your age, shift, kopi habits & goal to Horsemen, Hammer of Thor, Grow XL & NO.',
+    },
+    '/ms/alat/kalkulator-suplemen-lelaki-malaysia/': {
+      title: 'Kalkulator Suplemen Lelaki & Jadual Makan Malaysia [2027]',
+      desc: '✓ Kalkulator percuma pilih suplemen lelaki & jadual makan 24 jam di Malaysia: padankan umur, syif kerja & tabiat kopi dengan Horsemen, Grow XL & Hammer.',
+    },
+
 
 
 

@@ -104,6 +104,10 @@ const INSPECT_URLS = [
   'https://www.onyxmen.my/ms/panduan/panduan-suplemen-tenaga-lelaki-umur-40-dan-50-malaysia/',
   'https://www.onyxmen.my/guides/why-herbal-vitality-supplements-feel-slow-5-mistakes-malaysia/',
   'https://www.onyxmen.my/ms/panduan/kenapa-suplemen-herba-lambat-berkesan-5-kesilapan-lelaki-malaysia/',
+  'https://www.onyxmen.my/tools/authenticity-checker-malaysia/',
+  'https://www.onyxmen.my/ms/alat/semak-botol-original-malaysia/',
+  'https://www.onyxmen.my/tools/formula-finder-malaysia/',
+  'https://www.onyxmen.my/ms/alat/kalkulator-suplemen-lelaki-malaysia/',
 ];
 
 function base64UrlEncode(input) {

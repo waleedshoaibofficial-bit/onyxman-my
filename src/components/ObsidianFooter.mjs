@@ -275,6 +275,20 @@ export const FOOTER_BUYER_GUIDES = [
     labelMs: 'Perpustakaan Panduan Stamina & Protokol',
   },
   {
+    key: 'tool-authenticity-checker',
+    enPath: '/tools/authenticity-checker-malaysia/',
+    msPath: '/ms/alat/semak-botol-original-malaysia/',
+    labelEn: 'Fake vs Original Bottle Risk Checker (Free Tool)',
+    labelMs: 'Alat Semak Botol Original vs Tiruan (Percuma)',
+  },
+  {
+    key: 'tool-formula-finder',
+    enPath: '/tools/formula-finder-malaysia/',
+    msPath: '/ms/alat/kalkulator-suplemen-lelaki-malaysia/',
+    labelEn: 'Formula & 24-Hour Intake Schedule Calculator',
+    labelMs: 'Kalkulator Formula & Jadual Makan 24 Jam',
+  },
+  {
     key: 'guide-dosage-timing',
     enPath: '/guides/capsule-timing-absorption-protocol/',
     msPath: '/ms/panduan/masa-pengambilan-kapsul-dan-penyerapan-optimum/',

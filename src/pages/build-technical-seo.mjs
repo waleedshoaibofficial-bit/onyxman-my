@@ -48,6 +48,11 @@ const LASTMOD_DATE = '2026-11-05';
 const UPDATED_GUIDES_DATE = '2026-11-10';
 const WAVE2_GUIDES_DATE = '2026-11-11';
 const WAVE3_GUIDES_DATE = '2026-11-13';
+const WAVE7_TOOLS_DATE = '2026-12-17';
+const WAVE7_TOOL_ROUTES = new Set([
+  '/tools/authenticity-checker-malaysia/', '/ms/alat/semak-botol-original-malaysia/',
+  '/tools/formula-finder-malaysia/', '/ms/alat/kalkulator-suplemen-lelaki-malaysia/',
+]);
 const WAVE6_GUIDES_DATE = '2026-11-26';
 const WAVE6_GUIDE_ROUTES = new Set([
   '/guides/', '/ms/panduan/',
@@ -569,8 +574,10 @@ function renderUrlsetXml(entries, bannerComment) {
         )
         .join('\n');
 
-      const routeLastmod = WAVE6_GUIDE_ROUTES.has(entry.routePath)
-        ? WAVE6_GUIDES_DATE
+      const routeLastmod = WAVE7_TOOL_ROUTES.has(entry.routePath)
+        ? WAVE7_TOOLS_DATE
+        : WAVE6_GUIDE_ROUTES.has(entry.routePath)
+          ? WAVE6_GUIDES_DATE
         : WAVE5_GUIDE_ROUTES.has(entry.routePath)
           ? WAVE5_GUIDES_DATE
         : WAVE4_GUIDE_ROUTES.has(entry.routePath)
@@ -618,11 +625,11 @@ function buildSitemapIndexXml() {
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>https://www.onyxmen.my/sitemap-en.xml</loc>
-    <lastmod>${WAVE6_GUIDES_DATE}</lastmod>
+    <lastmod>${WAVE7_TOOLS_DATE}</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://www.onyxmen.my/sitemap-ms.xml</loc>
-    <lastmod>${WAVE6_GUIDES_DATE}</lastmod>
+    <lastmod>${WAVE7_TOOLS_DATE}</lastmod>
   </sitemap>
   <sitemap>
     <loc>https://www.onyxmen.my/sitemap-images.xml</loc>
@@ -893,6 +900,8 @@ All four Onyxmen formulations share a uniform price structure so Malaysian buyer
 - [Herbal Vitality Capsules vs Kopi Kuat Energy Coffee Malaysia (EN)](https://www.onyxmen.my/guides/herbal-vitality-capsules-vs-energy-coffee-kopi-kuat-malaysia/) | [BM](https://www.onyxmen.my/ms/panduan/kapsul-herba-lelaki-vs-kopi-kuat-tenaga-malaysia/)
 - [Men's Stamina & Vitality Guide Over 40 & 50 Malaysia (EN)](https://www.onyxmen.my/guides/mens-vitality-stamina-supplement-guide-over-40-50-malaysia/) | [BM](https://www.onyxmen.my/ms/panduan/panduan-suplemen-tenaga-lelaki-umur-40-dan-50-malaysia/)
 - [Why Herbal Vitality Supplements Feel Slow: 5 Mistakes Malaysia (EN)](https://www.onyxmen.my/guides/why-herbal-vitality-supplements-feel-slow-5-mistakes-malaysia/) | [BM](https://www.onyxmen.my/ms/panduan/kenapa-suplemen-herba-lambat-berkesan-5-kesilapan-lelaki-malaysia/)
+- [Interactive Fake vs Original Supplement Risk Checker Malaysia (EN)](https://www.onyxmen.my/tools/authenticity-checker-malaysia/) | [BM](https://www.onyxmen.my/ms/alat/semak-botol-original-malaysia/)
+- [Interactive Men's Formula & 24-Hour Schedule Calculator Malaysia (EN)](https://www.onyxmen.my/tools/formula-finder-malaysia/) | [BM](https://www.onyxmen.my/ms/alat/kalkulator-suplemen-lelaki-malaysia/)
 - [Discreet Packaging & COD Policy](https://www.onyxmen.my/discreet-shipping/)
 - [Complete AI Knowledge Encyclopedia (llms-full.txt)](https://www.onyxmen.my/llms-full.txt)
 
